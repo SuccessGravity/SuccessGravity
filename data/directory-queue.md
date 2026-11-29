@@ -1646,29 +1646,29 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] SaaSquatch — added; no public pricing page, recheck (2026-11-28)
 - [x] Cohere — added (2026-11-28)
 ## Refill 2026-11-25 — music, video, resume & AI writing
-- [ ] Soundful
-- [ ] Too Lost
-- [ ] ONErpm
-- [ ] Ableton Live
-- [ ] Bitwig Studio
-- [ ] Cubase
-- [ ] Logic Pro
-- [ ] Final Cut Pro
-- [ ] PowerDirector
-- [ ] FlowCV
-- [ ] Careerflow
-- [ ] Jobright
-- [ ] MyPerfectResume
-- [ ] HyperWrite
-- [ ] GPTZero
+- [x] Soundful — not added; Soundful Studio no longer available to the public (2026-11-29)
+- [x] Too Lost — added; site blocks automated access (403), recheck (2026-11-29)
+- [x] ONErpm — added; no public pricing page, recheck (2026-11-29)
+- [x] Ableton Live — added (2026-11-29)
+- [x] Bitwig Studio — added; Studio price not shown on buy page (winter promo), recheck (2026-11-29)
+- [x] Cubase — added (2026-11-29)
+- [x] Logic Pro — added (2026-11-29)
+- [x] Final Cut Pro — added (2026-11-29)
+- [x] PowerDirector — added; only Black Friday price shown, billing period unclear, recheck (2026-11-29)
+- [x] FlowCV — added (2026-11-29)
+- [x] Careerflow — added (2026-11-29)
+- [x] Jobright — added; no public pricing page, recheck (2026-11-29)
+- [x] MyPerfectResume — added; site returned 502, recheck (2026-11-29)
+- [x] HyperWrite — added (2026-11-29)
+- [x] GPTZero — added (2026-11-29)
 
 ## Refill 2026-11-27 — music, listings, funding, referral & AI writing (small categories)
-- [ ] RouteNote
-- [ ] SoundOn
-- [ ] FL Studio
-- [ ] Reason
-- [ ] Native Instruments Komplete
-- [ ] Output
+- [x] RouteNote — added; Premium price shown without currency, recheck (2026-11-29)
+- [x] SoundOn — added (2026-11-29)
+- [x] FL Studio — added (2026-11-29)
+- [x] Reason — added (2026-11-29)
+- [x] Native Instruments Komplete — added (2026-11-29)
+- [x] Output — added (2026-11-29)
 - [ ] Brownbook
 - [ ] Hotfrog
 - [ ] Manta
