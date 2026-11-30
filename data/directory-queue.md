@@ -1669,30 +1669,30 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Reason — added (2026-11-29)
 - [x] Native Instruments Komplete — added (2026-11-29)
 - [x] Output — added (2026-11-29)
-- [ ] Brownbook
-- [ ] Hotfrog
-- [ ] Manta
-- [ ] Chamber of Commerce
-- [ ] Rio SEO
-- [ ] Partoo
-- [ ] Taycor Financial
-- [ ] Clarify Capital
-- [ ] Mention Me
-- [ ] Typeface
+- [x] Brownbook — added (2026-11-30)
+- [x] Hotfrog — added; no prices on site, recheck (2026-11-30)
+- [x] Manta — added; site blocked (403), recheck (2026-11-30)
+- [x] Chamber of Commerce — added (2026-11-30)
+- [x] Rio SEO — added; demo form now goes to Qualtrics, recheck (2026-11-30)
+- [x] Partoo — added (2026-11-30)
+- [x] Taycor Financial — added (2026-11-30)
+- [x] Clarify Capital — added (2026-11-30)
+- [x] Mention Me — added (2026-11-30)
+- [x] Typeface — added (2026-11-30)
 
 ## Refill 2026-11-27 — PPC, attribution, affiliate & influencer
-- [ ] ClickGUARD
-- [ ] Smartly.io
-- [ ] iSpionage
-- [ ] Voluum
-- [ ] RedTrack
-- [ ] Hyros
-- [ ] Triple Whale
-- [ ] Northbeam
-- [ ] Rockerbox
-- [ ] Cometly
-- [ ] Wicked Reports
-- [ ] Partnerize
+- [x] ClickGUARD — added; price shown is a placeholder, recheck (2026-11-30)
+- [x] Smartly.io — added (2026-11-30)
+- [x] iSpionage — not added — redirects to TapClicks (2026-11-30)
+- [x] Voluum — added (2026-11-30)
+- [x] RedTrack — added (2026-11-30)
+- [x] Hyros — added (2026-11-30)
+- [x] Triple Whale — added; site blocked (403), recheck (2026-11-30)
+- [x] Northbeam — added (2026-11-30)
+- [x] Rockerbox — not added — redirects to DoubleVerify (2026-11-30)
+- [x] Cometly — added (2026-11-30)
+- [x] Wicked Reports — added (2026-11-30)
+- [x] Partnerize — added (2026-11-30)
 - [ ] Rakuten Advertising
 - [ ] CJ Affiliate
 - [ ] ClickBank
@@ -1727,3 +1727,75 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] Vitally
 - [ ] Planhat
 - [ ] Custify
+
+## Refill 2026-11-30 — AI writing & AI platforms
+- [ ] Phrasee
+- [ ] Writecream
+- [ ] Copysmith
+- [ ] ContentShake AI
+- [ ] LongShot AI
+- [ ] Neuroflash
+- [ ] Abacus.AI
+- [ ] Together AI
+- [ ] Groq
+- [ ] Fireworks AI
+- [ ] OpenRouter
+- [ ] Mistral AI
+- [ ] You.com
+
+## Refill 2026-11-30 — AI coding & dev data
+- [ ] v0
+- [ ] Sourcegraph Cody
+- [ ] Tempo Labs
+- [ ] Zed
+- [ ] Pinecone
+- [ ] Weaviate
+- [ ] LangSmith
+
+## Refill 2026-11-30 — Business banking & funding
+- [ ] Baselane
+- [ ] Grasshopper Bank
+- [ ] Funding Circle
+- [ ] SmartBiz Loans
+- [ ] Kapitus
+- [ ] Rapid Finance
+- [ ] iBusiness Funding
+- [ ] Camino Financial
+- [ ] Accion Opportunity Fund
+- [ ] Kiva
+
+## Refill 2026-11-30 — Image creation & influencer
+- [ ] Stability AI
+- [ ] Pebblely
+- [ ] Mokker
+- [ ] Flair.ai
+- [ ] Getimg.ai
+- [ ] Freepik AI
+- [ ] Billo
+
+## Refill 2026-11-30 — Landing pages, music & resume
+- [ ] Brizy
+- [ ] Thrive Architect
+- [ ] Shorthand
+- [ ] Audiomack
+- [ ] Resume Now
+- [ ] LiveCareer
+- [ ] Reactive Resume
+
+## Refill 2026-11-30 — SEO & site quality
+- [ ] Ryte
+- [ ] Botify
+- [ ] Lumar
+- [ ] Conductor
+- [ ] seoClarity
+- [ ] BrightEdge
+- [ ] Siteimprove
+- [ ] Morningscore
+- [ ] Positional
+- [ ] SEOptimer
+- [ ] WooRank
+- [ ] Raven Tools
+- [ ] Nightwatch
+- [ ] AccuRanker
+- [ ] Wincher
+- [ ] Texta
