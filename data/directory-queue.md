@@ -1693,30 +1693,30 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Cometly — added (2026-11-30)
 - [x] Wicked Reports — added (2026-11-30)
 - [x] Partnerize — added (2026-11-30)
-- [ ] Rakuten Advertising
-- [ ] CJ Affiliate
-- [ ] ClickBank
-- [ ] Commission Factory
-- [ ] Kiflo
-- [ ] Crossbeam
-- [ ] Foreplay
-- [ ] Atria
-- [ ] Superads
-- [ ] Pencil
-- [ ] Creatopy
-- [ ] Bannerbear
-- [ ] Placid
-- [ ] Templated
+- [x] Rakuten Advertising — added; no public pricing page, recheck (2026-12-01)
+- [x] CJ Affiliate — added; no public pricing page, recheck (2026-12-01)
+- [x] ClickBank — added; pricing page blocked (403), recheck (2026-12-01)
+- [x] Commission Factory — added (2026-12-01)
+- [x] Kiflo — added (2026-12-01)
+- [x] Crossbeam — added (2026-12-01)
+- [x] Foreplay — added (2026-12-01)
+- [x] Atria — added (2026-12-01)
+- [x] Superads — not added — now Superside Pro (renamed) (2026-12-01)
+- [x] Pencil — added (2026-12-01)
+- [x] Creatopy — not added — redirects to thebrief.ai (renamed) (2026-12-01)
+- [x] Bannerbear — added (2026-12-01)
+- [x] Placid — added (2026-12-01)
+- [x] Templated — added (2026-12-01)
 
 ## Refill 2026-11-27 — e-commerce analytics, contracts, AP & customer success
-- [ ] Polar Analytics
-- [ ] Lifetimely
-- [ ] BeProfit
-- [ ] Peel Insights
-- [ ] Daasity
-- [ ] Glew
-- [ ] Agiloft
-- [ ] LinkSquares
+- [x] Polar Analytics — added (2026-12-01)
+- [x] Lifetimely — added (2026-12-01)
+- [x] BeProfit — added (2026-12-01)
+- [x] Peel Insights — added (2026-12-01)
+- [x] Daasity — added (2026-12-01)
+- [x] Glew — added (2026-12-01)
+- [x] Agiloft — added (2026-12-01)
+- [x] LinkSquares — added (2026-12-01)
 - [ ] Veem
 - [ ] Routable
 - [ ] Stampli
