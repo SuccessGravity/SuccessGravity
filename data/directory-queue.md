@@ -1717,38 +1717,38 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Glew — added (2026-12-01)
 - [x] Agiloft — added (2026-12-01)
 - [x] LinkSquares — added (2026-12-01)
-- [ ] Veem
-- [ ] Routable
-- [ ] Stampli
-- [ ] Ordway
-- [ ] Gainsight
-- [ ] ChurnZero
-- [ ] Totango
-- [ ] Vitally
-- [ ] Planhat
-- [ ] Custify
+- [x] Veem — added (2026-12-02)
+- [x] Routable — added (2026-12-02)
+- [x] Stampli — added (2026-12-02)
+- [x] Ordway — added (2026-12-02)
+- [x] Gainsight — added (2026-12-02)
+- [x] ChurnZero — added (2026-12-02)
+- [x] Totango — not added — now Odie (renamed) (2026-12-02)
+- [x] Vitally — added (2026-12-02)
+- [x] Planhat — added (2026-12-02)
+- [x] Custify — added (2026-12-02)
 
 ## Refill 2026-11-30 — AI writing & AI platforms
-- [ ] Phrasee
-- [ ] Writecream
-- [ ] Copysmith
-- [ ] ContentShake AI
-- [ ] LongShot AI
-- [ ] Neuroflash
-- [ ] Abacus.AI
-- [ ] Together AI
-- [ ] Groq
-- [ ] Fireworks AI
-- [ ] OpenRouter
-- [ ] Mistral AI
-- [ ] You.com
+- [x] Phrasee — not added — redirects to jacquard.com (renamed) (2026-12-02)
+- [x] Writecream — added (2026-12-02)
+- [x] Copysmith — not added — now the parent company of Frase, Describely and Rytr (2026-12-02)
+- [x] ContentShake AI — not added — now Semrush Content Toolkit (renamed) (2026-12-02)
+- [x] LongShot AI — not added — discontinued mid-2025 (2026-12-02)
+- [x] Neuroflash — added (2026-12-02)
+- [x] Abacus.AI — added (2026-12-02)
+- [x] Together AI — added (2026-12-02)
+- [x] Groq — added (2026-12-02)
+- [x] Fireworks AI — added (2026-12-02)
+- [x] OpenRouter — added (2026-12-02)
+- [x] Mistral AI — dup (Mistral Le Chat) (2026-12-02)
+- [x] You.com — added (2026-12-02)
 
 ## Refill 2026-11-30 — AI coding & dev data
-- [ ] v0
-- [ ] Sourcegraph Cody
-- [ ] Tempo Labs
-- [ ] Zed
-- [ ] Pinecone
+- [x] v0 — dup (v0 by Vercel) (2026-12-02)
+- [x] Sourcegraph Cody — not added — Cody is not on Sourcegraph's pricing page (enterprise plan only) (2026-12-02)
+- [x] Tempo Labs — added (2026-12-02)
+- [x] Zed — added (2026-12-02)
+- [x] Pinecone — added (2026-12-02)
 - [ ] Weaviate
 - [ ] LangSmith
 
