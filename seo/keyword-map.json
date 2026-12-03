@@ -1243,6 +1243,18 @@
    ]
   },
   {
+   "id": "review:hootsuite",
+   "queries": [
+    "hootsuite review",
+    "is hootsuite worth it",
+    "hootsuite pros and cons"
+   ],
+   "owner": "/review/hootsuite/",
+   "support": [
+    "/pricing/hootsuite-2/"
+   ]
+  },
+  {
    "id": "review:hubspot",
    "queries": [
     "hubspot review",
@@ -2264,6 +2276,14 @@
     "how to set up google search console"
    ],
    "owner": "/guides/google-search-console-setup/",
+   "support": []
+  },
+  {
+   "id": "guide:hootsuite-social-media-setup",
+   "queries": [
+    "how to set up hootsuite for social media management"
+   ],
+   "owner": "/guides/hootsuite-social-media-setup/",
    "support": []
   },
   {
