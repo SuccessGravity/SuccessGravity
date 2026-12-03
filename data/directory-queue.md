@@ -1749,36 +1749,36 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Tempo Labs — added (2026-12-02)
 - [x] Zed — added (2026-12-02)
 - [x] Pinecone — added (2026-12-02)
-- [ ] Weaviate
-- [ ] LangSmith
+- [x] Weaviate
+- [x] LangSmith
 
 ## Refill 2026-11-30 — Business banking & funding
-- [ ] Baselane
-- [ ] Grasshopper Bank
-- [ ] Funding Circle
-- [ ] SmartBiz Loans
-- [ ] Kapitus
-- [ ] Rapid Finance
-- [ ] iBusiness Funding
-- [ ] Camino Financial
-- [ ] Accion Opportunity Fund
-- [ ] Kiva
+- [x] Baselane
+- [x] Grasshopper Bank
+- [x] Funding Circle — not added: fundingcircle.com/us says it no longer operates in the United States (US business sold to iBusiness Funding) (2026-12-03)
+- [x] SmartBiz Loans — added as SmartBiz Bank (smartbizloans.com redirects to smartbizbank.com)
+- [x] Kapitus
+- [x] Rapid Finance
+- [x] iBusiness Funding
+- [x] Camino Financial — not added: site says it no longer accepts new applications (2026-12-03)
+- [x] Accion Opportunity Fund
+- [x] Kiva
 
 ## Refill 2026-11-30 — Image creation & influencer
-- [ ] Stability AI
-- [ ] Pebblely
-- [ ] Mokker
-- [ ] Flair.ai
-- [ ] Getimg.ai
-- [ ] Freepik AI
-- [ ] Billo
+- [x] Stability AI
+- [x] Pebblely
+- [x] Mokker — not added: site says Mokker AI is now soona's AI Studio (2026-12-03)
+- [x] Flair.ai
+- [x] Getimg.ai
+- [x] Freepik AI — dup (Magnific, formerly Freepik)
+- [x] Billo
 
 ## Refill 2026-11-30 — Landing pages, music & resume
-- [ ] Brizy
-- [ ] Thrive Architect
-- [ ] Shorthand
-- [ ] Audiomack
-- [ ] Resume Now
+- [x] Brizy
+- [x] Thrive Architect
+- [x] Shorthand
+- [x] Audiomack
+- [x] Resume Now
 - [ ] LiveCareer
 - [ ] Reactive Resume
 
@@ -1799,3 +1799,79 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] AccuRanker
 - [ ] Wincher
 - [ ] Texta
+
+## Refill 2026-12-03 — Time tracking & timesheets
+- [ ] Memtime
+- [ ] Timing
+- [ ] actiTIME
+- [ ] QuickBooks Time
+- [ ] Tracking Time
+- [ ] WebWork Tracker
+- [ ] Apploye
+- [ ] DeskTime
+- [ ] ClockShark
+- [ ] OnTheClock
+- [ ] TimeSolv
+
+## Refill 2026-12-03 — File storage & transfer
+- [ ] WeTransfer
+- [ ] Smash
+- [ ] Filemail
+- [ ] MASV
+- [ ] TransferNow
+- [ ] Jottacloud
+- [ ] NordLocker
+- [ ] FileCloud
+- [ ] Files.com
+
+## Refill 2026-12-03 — Presentations & pitch decks
+- [ ] SlidesAI
+- [ ] Slido
+- [ ] Ludus
+- [ ] Zoho Show
+- [ ] Presentations.AI
+- [ ] Slidesgo
+- [ ] AhaSlides
+
+## Refill 2026-12-03 — Video editing
+- [ ] Movavi Video Editor
+- [ ] Clideo
+- [ ] Flixier
+- [ ] InVideo
+- [ ] Wisecut
+- [ ] Gling
+- [ ] AutoCut
+- [ ] TimeBolt
+
+## Refill 2026-12-03 — Data analysis & spreadsheets
+- [ ] Coefficient
+- [ ] Numerous.ai
+- [ ] Formula Bot
+- [ ] Count
+- [ ] Quadratic
+
+## Refill 2026-12-03 — Business listings & local SEO
+- [ ] Local Falcon
+- [ ] Chatmeter
+- [ ] ReviewTrackers
+- [ ] Vendasta
+- [ ] Merchynt
+
+## Refill 2026-12-03 — Government & free resources
+- [ ] SBA Lender Match
+- [ ] SAM.gov
+- [ ] USPTO Trademark Center
+- [ ] IRS EIN Assistant
+- [ ] Small Business Development Centers
+- [ ] E-Verify
+
+## Refill 2026-12-03 — Finance tools
+- [ ] Runway Financial
+- [ ] Dryrun
+- [ ] Agicap
+- [ ] Fuelfinance
+- [ ] Cube
+- [ ] Abacum
+- [ ] Datarails
+- [ ] Vena
+- [ ] Finaloop
