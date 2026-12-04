@@ -1779,35 +1779,35 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Shorthand
 - [x] Audiomack
 - [x] Resume Now
-- [ ] LiveCareer
-- [ ] Reactive Resume
+- [x] LiveCareer — not added: livecareer.com returned 503 to automated reads, recheck later (2026-12-04)
+- [x] Reactive Resume
 
 ## Refill 2026-11-30 — SEO & site quality
-- [ ] Ryte
-- [ ] Botify
-- [ ] Lumar
-- [ ] Conductor
-- [ ] seoClarity
-- [ ] BrightEdge
-- [ ] Siteimprove
-- [ ] Morningscore
-- [ ] Positional
-- [ ] SEOptimer
-- [ ] WooRank
-- [ ] Raven Tools
-- [ ] Nightwatch
-- [ ] AccuRanker
-- [ ] Wincher
-- [ ] Texta
+- [x] Ryte — added; no prices on site, recheck (2026-12-04)
+- [x] Botify
+- [x] Lumar
+- [x] Conductor
+- [x] seoClarity
+- [x] BrightEdge
+- [x] Siteimprove
+- [x] Morningscore
+- [x] Positional — not added: positional.com now redirects to sunbeam.ai (a different product) (2026-12-04)
+- [x] SEOptimer — not added: seoptimer.com returns 403 to automated reads, recheck later (2026-12-04)
+- [x] WooRank — added; pricing page not readable (script-rendered), recheck (2026-12-04)
+- [x] Raven Tools
+- [x] Nightwatch
+- [x] AccuRanker — added; billing period of the listed price unclear, recheck (2026-12-04)
+- [x] Wincher — added; pricing page amounts not readable, recheck (2026-12-04)
+- [x] Texta — not added: texta.ai returns 402 to automated reads, recheck later (2026-12-04)
 
 ## Refill 2026-12-03 — Time tracking & timesheets
-- [ ] Memtime
-- [ ] Timing
-- [ ] actiTIME
-- [ ] QuickBooks Time
-- [ ] Tracking Time
-- [ ] WebWork Tracker
-- [ ] Apploye
+- [x] Memtime — added; billing period labels unclear, recheck (2026-12-04)
+- [x] Timing
+- [x] actiTIME
+- [x] QuickBooks Time — dup (same website as QuickBooks)
+- [x] Tracking Time
+- [x] WebWork Tracker
+- [x] Apploye
 - [ ] DeskTime
 - [ ] ClockShark
 - [ ] OnTheClock
