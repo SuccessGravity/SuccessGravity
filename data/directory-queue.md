@@ -1808,30 +1808,30 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Tracking Time
 - [x] WebWork Tracker
 - [x] Apploye
-- [ ] DeskTime
-- [ ] ClockShark
-- [ ] OnTheClock
-- [ ] TimeSolv
+- [x] DeskTime
+- [x] ClockShark
+- [x] OnTheClock
+- [x] TimeSolv
 
 ## Refill 2026-12-03 — File storage & transfer
-- [ ] WeTransfer
-- [ ] Smash
-- [ ] Filemail
-- [ ] MASV
-- [ ] TransferNow
-- [ ] Jottacloud
-- [ ] NordLocker
-- [ ] FileCloud
-- [ ] Files.com
+- [x] WeTransfer
+- [x] Smash
+- [x] Filemail
+- [x] MASV
+- [x] TransferNow
+- [x] Jottacloud
+- [x] NordLocker
+- [x] FileCloud
+- [x] Files.com
 
 ## Refill 2026-12-03 — Presentations & pitch decks
-- [ ] SlidesAI
-- [ ] Slido
-- [ ] Ludus
-- [ ] Zoho Show
-- [ ] Presentations.AI
-- [ ] Slidesgo
-- [ ] AhaSlides
+- [x] SlidesAI
+- [x] Slido
+- [x] Ludus
+- [x] Zoho Show
+- [x] Presentations.AI
+- [x] Slidesgo
+- [x] AhaSlides
 
 ## Refill 2026-12-03 — Video editing
 - [ ] Movavi Video Editor
@@ -1875,3 +1875,85 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] Datarails
 - [ ] Vena
 - [ ] Finaloop
+
+## Refill 2026-12-05 — Data pipelines & reporting connectors
+- [ ] Sheetgo
+- [ ] Rowy
+- [ ] Porter Metrics
+- [ ] Dataddo
+- [ ] Windsor.ai
+- [ ] Coupler.io
+
+## Refill 2026-12-05 — Landing pages & funnels
+- [ ] Mixo
+- [ ] Umso
+- [ ] Groove.cm
+- [ ] Simvoly
+- [ ] Convertri
+
+## Refill 2026-12-05 — Forms & surveys
+- [ ] Alchemer
+- [ ] QuestionPro
+- [ ] SurveySparrow
+- [ ] Feedier
+
+## Refill 2026-12-05 — Ecommerce & print on demand
+- [ ] Big Cartel
+- [ ] Gelato
+- [ ] Gooten
+- [ ] SPOD
+- [ ] DSers
+- [ ] CJdropshipping
+- [ ] Syncee
+- [ ] Sellvia
+
+## Refill 2026-12-05 — SEO tools & plugins
+- [ ] AIOSEO
+- [ ] Writerzen
+- [ ] LinkWhisper
+- [ ] KWFinder
+- [ ] SEOTesting
+- [ ] Squirrly SEO
+
+## Refill 2026-12-05 — AI content & CMS
+- [ ] Narrato
+- [ ] Arvow
+- [ ] SEOWriting.ai
+- [ ] Article Forge
+- [ ] Contentful
+- [ ] Storyblok
+
+## Refill 2026-12-05 — Reviews & testimonials
+- [ ] Trustmary
+- [ ] Shapo
+- [ ] Senja
+- [ ] Testimonial.to
+
+## Refill 2026-12-05 — Government & public resources
+- [ ] Census Business Builder
+- [ ] Minority Business Development Agency
+- [ ] APEX Accelerators
+- [ ] Companies House
+
+## Refill 2026-12-05 — Funding & finance
+- [ ] Stripe Capital
+- [ ] Shopify Capital
+- [ ] Wayflyer
+- [ ] Forecastr
+- [ ] Mosaic
+
+## Refill 2026-12-05 — Creative, music & careers
+- [ ] Renderforest
+- [ ] Promo.com
+- [ ] Symphonic Distribution
+- [ ] Level Music
+- [ ] Wozber
+- [ ] Topaz Photo AI
+- [ ] Claid
+
+## Refill 2026-12-05 — Misc small-business software
+- [ ] Zcal
+- [ ] Warp
+- [ ] OneSpan Sign
+- [ ] Ambassador
+- [ ] Genius Referrals
