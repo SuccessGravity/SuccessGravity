@@ -1834,35 +1834,35 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] AhaSlides
 
 ## Refill 2026-12-03 — Video editing
-- [ ] Movavi Video Editor
-- [ ] Clideo
-- [ ] Flixier
-- [ ] InVideo
-- [ ] Wisecut
-- [ ] Gling
-- [ ] AutoCut
-- [ ] TimeBolt
+- [x] Movavi Video Editor — dup (Movavi)
+- [x] Clideo
+- [x] Flixier
+- [x] InVideo — dup (InVideo AI)
+- [x] Wisecut
+- [x] Gling
+- [x] AutoCut
+- [x] TimeBolt
 
 ## Refill 2026-12-03 — Data analysis & spreadsheets
-- [ ] Coefficient
-- [ ] Numerous.ai
-- [ ] Formula Bot
-- [ ] Count
-- [ ] Quadratic
+- [x] Coefficient
+- [x] Numerous.ai
+- [x] Formula Bot — renamed to Better Analyst (betteranalyst.com), not added
+- [x] Count
+- [x] Quadratic
 
 ## Refill 2026-12-03 — Business listings & local SEO
-- [ ] Local Falcon
-- [ ] Chatmeter
-- [ ] ReviewTrackers
-- [ ] Vendasta
-- [ ] Merchynt
+- [x] Local Falcon
+- [x] Chatmeter
+- [x] ReviewTrackers
+- [x] Vendasta
+- [x] Merchynt
 
 ## Refill 2026-12-03 — Government & free resources
-- [ ] SBA Lender Match
-- [ ] SAM.gov
-- [ ] USPTO Trademark Center
-- [ ] IRS EIN Assistant
-- [ ] Small Business Development Centers
+- [x] SBA Lender Match
+- [x] SAM.gov
+- [x] USPTO Trademark Center
+- [x] IRS EIN Assistant
+- [x] Small Business Development Centers
 - [ ] E-Verify
 
 ## Refill 2026-12-03 — Finance tools
