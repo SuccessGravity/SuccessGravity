@@ -1863,36 +1863,36 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] USPTO Trademark Center
 - [x] IRS EIN Assistant
 - [x] Small Business Development Centers
-- [ ] E-Verify
+- [x] E-Verify
 
 ## Refill 2026-12-03 — Finance tools
-- [ ] Runway Financial
-- [ ] Dryrun
-- [ ] Agicap
-- [ ] Fuelfinance
-- [ ] Cube
-- [ ] Abacum
-- [ ] Datarails
-- [ ] Vena
-- [ ] Finaloop
+- [x] Runway Financial — skipped: official site not confirmed (runway.com is Runway AI video), retry later
+- [x] Dryrun
+- [x] Agicap
+- [x] Fuelfinance — added as Fuel
+- [x] Cube
+- [x] Abacum
+- [x] Datarails
+- [x] Vena
+- [x] Finaloop
 
 ## Refill 2026-12-05 — Data pipelines & reporting connectors
-- [ ] Sheetgo
-- [ ] Rowy
-- [ ] Porter Metrics
-- [ ] Dataddo
-- [ ] Windsor.ai
-- [ ] Coupler.io
+- [x] Sheetgo
+- [x] Rowy
+- [x] Porter Metrics
+- [x] Dataddo
+- [x] Windsor.ai
+- [x] Coupler.io
 
 ## Refill 2026-12-05 — Landing pages & funnels
-- [ ] Mixo
-- [ ] Umso
-- [ ] Groove.cm
-- [ ] Simvoly
-- [ ] Convertri
+- [x] Mixo
+- [x] Umso
+- [x] Groove.cm — dup (same company as GrooveFunnels; Groove enrollment closed, moving to Scale.gg)
+- [x] Simvoly
+- [x] Convertri
 
 ## Refill 2026-12-05 — Forms & surveys
-- [ ] Alchemer
+- [x] Alchemer
 - [ ] QuestionPro
 - [ ] SurveySparrow
 - [ ] Feedier
