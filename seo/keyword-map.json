@@ -1194,6 +1194,18 @@
    ]
   },
   {
+   "id": "review:fyxer",
+   "queries": [
+    "fyxer ai review",
+    "is fyxer ai worth it",
+    "fyxer ai pros and cons"
+   ],
+   "owner": "/review/fyxer/",
+   "support": [
+    "/pricing/fyxer/"
+   ]
+  },
+  {
    "id": "review:gamma",
    "queries": [
     "gamma review",
@@ -1325,7 +1337,8 @@
    ],
    "owner": "/review/mailmodo/",
    "support": [
-    "/pricing/mailmodo/"
+    "/pricing/mailmodo/",
+    "/alternatives/mailmodo/"
    ]
   },
   {
@@ -1501,6 +1514,18 @@
    ]
   },
   {
+   "id": "review:teal",
+   "queries": [
+    "teal review",
+    "is teal worth it",
+    "teal pros and cons"
+   ],
+   "owner": "/review/teal/",
+   "support": [
+    "/pricing/teal/"
+   ]
+  },
+  {
    "id": "review:tidio",
    "queries": [
     "tidio review",
@@ -1665,6 +1690,19 @@
    ]
   },
   {
+   "id": "alternatives:mailmodo",
+   "queries": [
+    "mailmodo alternatives",
+    "best mailmodo alternatives",
+    "sites like mailmodo",
+    "cheaper than mailmodo"
+   ],
+   "owner": "/alternatives/mailmodo/",
+   "support": [
+    "/review/mailmodo/"
+   ]
+  },
+  {
    "id": "alternatives:semrush",
    "queries": [
     "semrush alternatives",
@@ -1776,6 +1814,15 @@
     "gemini vs claude"
    ],
    "owner": "/compare/claude-vs-gemini/",
+   "support": []
+  },
+  {
+   "id": "compare:clickup-vs-monday-com",
+   "queries": [
+    "clickup vs monday.com",
+    "monday.com vs clickup"
+   ],
+   "owner": "/compare/clickup-vs-monday-com/",
    "support": []
   },
   {
@@ -2204,6 +2251,14 @@
     "courses and communities tools free plans"
    ],
    "owner": "/category/courses-community/",
+   "support": []
+  },
+  {
+   "id": "guide:activecampaign-email-automation",
+   "queries": [
+    "how to set up activecampaign email automation"
+   ],
+   "owner": "/guides/activecampaign-email-automation/",
    "support": []
   },
   {
