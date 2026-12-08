@@ -1893,35 +1893,35 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-05 — Forms & surveys
 - [x] Alchemer
-- [ ] QuestionPro
-- [ ] SurveySparrow
-- [ ] Feedier
+- [x] QuestionPro
+- [x] SurveySparrow
+- [x] Feedier
 
 ## Refill 2026-12-05 — Ecommerce & print on demand
-- [ ] Big Cartel
-- [ ] Gelato
-- [ ] Gooten
-- [ ] SPOD
-- [ ] DSers
-- [ ] CJdropshipping
-- [ ] Syncee
-- [ ] Sellvia
+- [x] Big Cartel
+- [x] Gelato
+- [x] Gooten
+- [x] SPOD — gone — spod.com now redirects to Spreadshop Spreadconnect
+- [x] DSers
+- [x] CJdropshipping
+- [x] Syncee
+- [x] Sellvia
 
 ## Refill 2026-12-05 — SEO tools & plugins
-- [ ] AIOSEO
-- [ ] Writerzen
-- [ ] LinkWhisper
-- [ ] KWFinder
-- [ ] SEOTesting
-- [ ] Squirrly SEO
+- [x] AIOSEO
+- [x] Writerzen
+- [x] LinkWhisper
+- [x] KWFinder — dup (Mangools)
+- [x] SEOTesting
+- [x] Squirrly SEO
 
 ## Refill 2026-12-05 — AI content & CMS
-- [ ] Narrato
-- [ ] Arvow
-- [ ] SEOWriting.ai
-- [ ] Article Forge
-- [ ] Contentful
-- [ ] Storyblok
+- [x] Narrato — gone — narrato.io now redirects to typeface.ai
+- [x] Arvow
+- [x] SEOWriting.ai
+- [x] Article Forge
+- [x] Contentful
+- [x] Storyblok
 
 ## Refill 2026-12-05 — Reviews & testimonials
 - [ ] Trustmary
@@ -1957,3 +1957,79 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] OneSpan Sign
 - [ ] Ambassador
 - [ ] Genius Referrals
+
+## Refill 2026-12-08 — Restaurants & hospitality
+- [ ] Lightspeed Restaurant
+- [ ] SpotOn
+- [ ] Jolt
+- [ ] MarginEdge
+- [ ] Restaurant365
+- [ ] BentoBox
+- [ ] Popmenu
+- [ ] Owner.com
+- [ ] ChowNow
+- [ ] SevenRooms
+- [ ] Tock
+- [ ] OpenTable
+
+## Refill 2026-12-08 — Health & wellness practices
+- [ ] Practice Better
+- [ ] Healthie
+- [ ] Curve Dental
+- [ ] DrChrono
+
+## Refill 2026-12-08 — Legal
+- [ ] LawPay
+
+## Refill 2026-12-08 — Field service & trades
+- [ ] JobTread
+- [ ] Contractor Foreman
+- [ ] ServiceM8
+- [ ] GorillaDesk
+- [ ] Service Autopilot
+- [ ] LMN
+- [ ] Yardbook
+- [ ] Arborgold
+
+## Refill 2026-12-08 — Real estate & property management
+- [ ] Follow Up Boss
+- [ ] Lofty
+- [ ] Wise Agent
+- [ ] LionDesk
+- [ ] Buildium
+- [ ] AppFolio
+- [ ] TenantCloud
+- [ ] Avail
+- [ ] RentRedi
+- [ ] Hemlane
+- [ ] DoorLoop
+- [ ] Innago
+
+## Refill 2026-12-08 — Nonprofits & membership
+- [ ] Bloomerang
+- [ ] Donorbox
+- [ ] Givebutter
+- [ ] Little Green Light
+- [ ] Neon CRM
+- [ ] Zeffy
+- [ ] DonorPerfect
+- [ ] Wild Apricot
+- [ ] Glue Up
+- [ ] Raklet
+
+## Refill 2026-12-08 — Events
+- [ ] Eventbrite
+- [ ] Luma
+- [ ] Whova
+- [ ] Accelevents
+- [ ] RSVPify
+
+## Refill 2026-12-08 — Social media & finance
+- [ ] Vista Social
+- [ ] CoSchedule
+- [ ] Typefully
+- [ ] Hypefury
+- [ ] FeedHive
+- [ ] Circleboom
+- [ ] Kubera
+- [ ] Tiller
