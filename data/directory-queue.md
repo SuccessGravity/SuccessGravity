@@ -1924,39 +1924,39 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Storyblok
 
 ## Refill 2026-12-05 — Reviews & testimonials
-- [ ] Trustmary
-- [ ] Shapo
-- [ ] Senja
-- [ ] Testimonial.to
+- [x] Trustmary
+- [x] Shapo
+- [x] Senja
+- [x] Testimonial.to
 
 ## Refill 2026-12-05 — Government & public resources
-- [ ] Census Business Builder
-- [ ] Minority Business Development Agency
-- [ ] APEX Accelerators
-- [ ] Companies House
+- [x] Census Business Builder
+- [x] Minority Business Development Agency
+- [x] APEX Accelerators
+- [x] Companies House
 
 ## Refill 2026-12-05 — Funding & finance
-- [ ] Stripe Capital
-- [ ] Shopify Capital
-- [ ] Wayflyer
-- [ ] Forecastr
-- [ ] Mosaic
+- [x] Stripe Capital
+- [x] Shopify Capital
+- [x] Wayflyer
+- [x] Forecastr
+- [x] Mosaic — gone — mosaic.tech now redirects to hibob.com
 
 ## Refill 2026-12-05 — Creative, music & careers
-- [ ] Renderforest
-- [ ] Promo.com
-- [ ] Symphonic Distribution
-- [ ] Level Music
-- [ ] Wozber
-- [ ] Topaz Photo AI
-- [ ] Claid
+- [x] Renderforest
+- [x] Promo.com
+- [x] Symphonic Distribution — dup (Symphonic)
+- [x] Level Music — skipped — official site not reachable, no vendor page found
+- [x] Wozber
+- [x] Topaz Photo AI — dup (Topaz Labs)
+- [x] Claid
 
 ## Refill 2026-12-05 — Misc small-business software
-- [ ] Zcal
-- [ ] Warp
-- [ ] OneSpan Sign
-- [ ] Ambassador
-- [ ] Genius Referrals
+- [x] Zcal
+- [x] Warp
+- [x] OneSpan Sign — dup (OneSpan)
+- [x] Ambassador
+- [x] Genius Referrals
 
 ## Refill 2026-12-08 — Restaurants & hospitality
 - [ ] Lightspeed Restaurant
