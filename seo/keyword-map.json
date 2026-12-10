@@ -208,7 +208,9 @@
     "heygen cost"
    ],
    "owner": "/pricing/heygen/",
-   "support": []
+   "support": [
+    "/review/heygen/"
+   ]
   },
   {
    "id": "pricing:mailchimp",
@@ -1252,6 +1254,18 @@
    "owner": "/review/heepsy/",
    "support": [
     "/pricing/heepsy/"
+   ]
+  },
+  {
+   "id": "review:heygen",
+   "queries": [
+    "heygen review",
+    "is heygen worth it",
+    "heygen pros and cons"
+   ],
+   "owner": "/review/heygen/",
+   "support": [
+    "/pricing/heygen/"
    ]
   },
   {
@@ -2380,6 +2394,14 @@
     "how to set up klaviyo for shopify"
    ],
    "owner": "/guides/klaviyo-shopify-setup/",
+   "support": []
+  },
+  {
+   "id": "guide:loom-screen-recording-setup",
+   "queries": [
+    "how to use loom for screen recording and async video"
+   ],
+   "owner": "/guides/loom-screen-recording-setup/",
    "support": []
   },
   {
