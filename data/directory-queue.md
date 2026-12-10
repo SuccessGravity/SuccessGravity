@@ -1959,33 +1959,33 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Genius Referrals
 
 ## Refill 2026-12-08 — Restaurants & hospitality
-- [ ] Lightspeed Restaurant
-- [ ] SpotOn
-- [ ] Jolt
-- [ ] MarginEdge
-- [ ] Restaurant365
-- [ ] BentoBox
-- [ ] Popmenu
-- [ ] Owner.com
-- [ ] ChowNow
-- [ ] SevenRooms
-- [ ] Tock
-- [ ] OpenTable
+- [x] Lightspeed Restaurant
+- [x] SpotOn
+- [x] Jolt — not added: jolt.com now redirects to SmartSense (different company)
+- [x] MarginEdge
+- [x] Restaurant365
+- [x] BentoBox
+- [x] Popmenu
+- [x] Owner.com
+- [x] ChowNow
+- [x] SevenRooms
+- [x] Tock
+- [x] OpenTable
 
 ## Refill 2026-12-08 — Health & wellness practices
-- [ ] Practice Better
-- [ ] Healthie
-- [ ] Curve Dental
-- [ ] DrChrono
+- [x] Practice Better
+- [x] Healthie
+- [x] Curve Dental
+- [x] DrChrono
 
 ## Refill 2026-12-08 — Legal
-- [ ] LawPay
+- [x] LawPay
 
 ## Refill 2026-12-08 — Field service & trades
-- [ ] JobTread
-- [ ] Contractor Foreman
-- [ ] ServiceM8
-- [ ] GorillaDesk
+- [x] JobTread
+- [x] Contractor Foreman
+- [x] ServiceM8
+- [x] GorillaDesk
 - [ ] Service Autopilot
 - [ ] LMN
 - [ ] Yardbook
@@ -2033,3 +2033,82 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] Circleboom
 - [ ] Kubera
 - [ ] Tiller
+
+## Refill 2026-12-10 — Salons & beauty
+- [ ] Boulevard
+- [ ] GlossGenius
+- [ ] Mangomint
+- [ ] Zenoti
+- [ ] Phorest
+- [ ] SalonBiz
+- [ ] Rosy Salon Software
+
+## Refill 2026-12-10 — Fitness studios & gyms
+- [ ] Glofox
+- [ ] Arbox
+- [ ] Zen Planner
+- [ ] Wodify
+- [ ] PushPress
+- [ ] Mariana Tek
+- [ ] TeamUp
+- [ ] bsport
+- [ ] Exercise.com
+
+## Refill 2026-12-10 — Auto repair shops
+- [ ] Tekmetric
+- [ ] Shopmonkey
+- [ ] Mitchell 1
+- [ ] AutoLeap
+- [ ] Shop-Ware
+- [ ] ARI
+- [ ] Garage360
+- [ ] Protractor
+- [ ] Bolt On Technology
+- [ ] Torque360
+
+## Refill 2026-12-10 — Childcare
+- [ ] Brightwheel
+- [ ] Procare
+- [ ] Lillio
+- [ ] Kangarootime
+
+## Refill 2026-12-10 — Cleaning & home services
+- [ ] ZenMaid
+- [ ] Launch27
+- [ ] Swept
+- [ ] Fieldpulse
+- [ ] mHelpDesk
+
+## Refill 2026-12-10 — Accounting firms
+- [ ] Uku
+- [ ] Liscio
+- [ ] SmartVault
+
+## Refill 2026-12-10 — Pet care
+- [ ] Gingr
+- [ ] PetExec
+- [ ] MoeGo
+- [ ] Time To Pet
+- [ ] Precise Petcare
+- [ ] Revelation Pets
+- [ ] DaySmart Pet
+- [ ] Kennel Connection
+
+## Refill 2026-12-10 — Fleet, delivery & routing
+- [ ] Fleetio
+- [ ] Samsara
+- [ ] Motive
+- [ ] Onfleet
+- [ ] Tookan
+- [ ] Routific
+- [ ] OptimoRoute
+- [ ] Circuit for Teams
+- [ ] Upper
+- [ ] Track-POD
+
+## Refill 2026-12-10 — Vacation rentals & lodging
+- [ ] Cloudbeds
+- [ ] Little Hotelier
+- [ ] Hostaway
+- [ ] Guesty
+- [ ] Lodgify
