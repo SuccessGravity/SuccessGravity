@@ -1986,30 +1986,30 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Contractor Foreman
 - [x] ServiceM8
 - [x] GorillaDesk
-- [ ] Service Autopilot
-- [ ] LMN
-- [ ] Yardbook
-- [ ] Arborgold
+- [x] Service Autopilot (pricing page unreadable)
+- [x] LMN
+- [x] Yardbook (pricing page 403)
+- [x] Arborgold
 
 ## Refill 2026-12-08 — Real estate & property management
-- [ ] Follow Up Boss
-- [ ] Lofty
-- [ ] Wise Agent
-- [ ] LionDesk
-- [ ] Buildium
-- [ ] AppFolio
-- [ ] TenantCloud
-- [ ] Avail
-- [ ] RentRedi
-- [ ] Hemlane
-- [ ] DoorLoop
-- [ ] Innago
+- [x] Follow Up Boss
+- [x] Lofty
+- [x] Wise Agent
+- [x] LionDesk (no public pricing)
+- [x] Buildium
+- [x] AppFolio
+- [x] TenantCloud
+- [x] Avail
+- [x] RentRedi
+- [x] Hemlane
+- [x] DoorLoop (billing period unclear)
+- [x] Innago
 
 ## Refill 2026-12-08 — Nonprofits & membership
-- [ ] Bloomerang
-- [ ] Donorbox
-- [ ] Givebutter
-- [ ] Little Green Light
+- [x] Bloomerang
+- [x] Donorbox
+- [x] Givebutter
+- [x] Little Green Light
 - [ ] Neon CRM
 - [ ] Zeffy
 - [ ] DonorPerfect
