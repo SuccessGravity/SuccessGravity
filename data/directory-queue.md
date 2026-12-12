@@ -2010,32 +2010,32 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Donorbox
 - [x] Givebutter
 - [x] Little Green Light
-- [ ] Neon CRM
-- [ ] Zeffy
-- [ ] DonorPerfect
-- [ ] Wild Apricot
-- [ ] Glue Up
-- [ ] Raklet
+- [x] Neon CRM
+- [x] Zeffy
+- [x] DonorPerfect
+- [x] Wild Apricot
+- [x] Glue Up
+- [x] Raklet
 
 ## Refill 2026-12-08 — Events
-- [ ] Eventbrite
-- [ ] Luma
-- [ ] Whova
-- [ ] Accelevents
-- [ ] RSVPify
+- [x] Eventbrite
+- [x] Luma
+- [x] Whova
+- [x] Accelevents
+- [x] RSVPify
 
 ## Refill 2026-12-08 — Social media & finance
-- [ ] Vista Social
-- [ ] CoSchedule
-- [ ] Typefully
-- [ ] Hypefury
-- [ ] FeedHive
-- [ ] Circleboom
-- [ ] Kubera
-- [ ] Tiller
+- [x] Vista Social
+- [x] CoSchedule
+- [x] Typefully — added; plan prices not shown in the page text, recheck (2026-12-12)
+- [x] Hypefury
+- [x] FeedHive
+- [x] Circleboom
+- [x] Kubera
+- [x] Tiller
 
 ## Refill 2026-12-10 — Salons & beauty
-- [ ] Boulevard
+- [x] Boulevard
 - [ ] GlossGenius
 - [ ] Mangomint
 - [ ] Zenoti
