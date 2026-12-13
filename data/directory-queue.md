@@ -2036,30 +2036,30 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-10 — Salons & beauty
 - [x] Boulevard
-- [ ] GlossGenius
-- [ ] Mangomint
-- [ ] Zenoti
-- [ ] Phorest
-- [ ] SalonBiz
-- [ ] Rosy Salon Software
+- [x] GlossGenius
+- [x] Mangomint
+- [x] Zenoti
+- [x] Phorest
+- [x] SalonBiz
+- [x] Rosy Salon Software
 
 ## Refill 2026-12-10 — Fitness studios & gyms
-- [ ] Glofox
-- [ ] Arbox
-- [ ] Zen Planner
-- [ ] Wodify
-- [ ] PushPress
-- [ ] Mariana Tek
-- [ ] TeamUp
-- [ ] bsport
-- [ ] Exercise.com
+- [x] Glofox
+- [x] Arbox
+- [x] Zen Planner
+- [x] Wodify — added; site blocked (Cloudflare 403), price unverified (2026-12-13)
+- [x] PushPress
+- [x] Mariana Tek
+- [x] TeamUp
+- [x] bsport
+- [x] Exercise.com
 
 ## Refill 2026-12-10 — Auto repair shops
-- [ ] Tekmetric
-- [ ] Shopmonkey
-- [ ] Mitchell 1
-- [ ] AutoLeap
-- [ ] Shop-Ware
+- [x] Tekmetric
+- [x] Shopmonkey
+- [x] Mitchell 1 — added; no public prices, store returned 403 (2026-12-13)
+- [x] AutoLeap
+- [x] Shop-Ware
 - [ ] ARI
 - [ ] Garage360
 - [ ] Protractor
