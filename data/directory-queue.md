@@ -2060,34 +2060,34 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Mitchell 1 — added; no public prices, store returned 403 (2026-12-13)
 - [x] AutoLeap
 - [x] Shop-Ware
-- [ ] ARI
-- [ ] Garage360
-- [ ] Protractor
-- [ ] Bolt On Technology
-- [ ] Torque360
+- [x] ARI
+- [x] Garage360 — added; garage360.com is a garage-door company, used garage360.io (2026-12-14)
+- [x] Protractor — added; pricing page behind bot check (2026-12-14)
+- [x] Bolt On Technology — added; no public prices (2026-12-14)
+- [x] Torque360
 
 ## Refill 2026-12-10 — Childcare
-- [ ] Brightwheel
-- [ ] Procare
-- [ ] Lillio
-- [ ] Kangarootime
+- [x] Brightwheel — added; no public prices (2026-12-14)
+- [x] Procare — added; request-pricing form only (2026-12-14)
+- [x] Lillio — added; no public prices (2026-12-14)
+- [x] Kangarootime — added; no public prices (2026-12-14)
 
 ## Refill 2026-12-10 — Cleaning & home services
-- [ ] ZenMaid
-- [ ] Launch27
-- [ ] Swept
-- [ ] Fieldpulse
-- [ ] mHelpDesk
+- [x] ZenMaid
+- [x] Launch27
+- [x] Swept
+- [x] Fieldpulse — added as FieldPulse; no public prices (2026-12-14)
+- [x] mHelpDesk — added; no public prices (2026-12-14)
 
 ## Refill 2026-12-10 — Accounting firms
-- [ ] Uku
-- [ ] Liscio
-- [ ] SmartVault
+- [x] Uku
+- [x] Liscio
+- [x] SmartVault
 
 ## Refill 2026-12-10 — Pet care
-- [ ] Gingr
-- [ ] PetExec
-- [ ] MoeGo
+- [x] Gingr
+- [x] PetExec — added; no public prices (2026-12-14)
+- [x] MoeGo
 - [ ] Time To Pet
 - [ ] Precise Petcare
 - [ ] Revelation Pets
@@ -2112,3 +2112,79 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] Hostaway
 - [ ] Guesty
 - [ ] Lodgify
+
+## Refill 2026-12-14 — Rentals, churches & nonprofits, construction, restaurants
+- [ ] Rentec Direct
+- [ ] TurboTenant
+- [ ] Planning Center
+- [ ] Breeze ChMS
+- [ ] Tithe.ly
+- [ ] Virtuous
+- [ ] Raken
+- [ ] BuildBook
+- [ ] Craftable
+
+## Refill 2026-12-14 — Photography studios
+- [ ] Studio Ninja
+- [ ] Táve
+- [ ] Pixieset
+- [ ] ShootProof
+- [ ] Pic-Time
+- [ ] Iris Works
+- [ ] Sprout Studio
+
+## Refill 2026-12-14 — Medical, dental & therapy practices
+- [ ] NexHealth
+- [ ] Dentrix Ascend
+- [ ] tab32
+- [ ] IntakeQ
+- [ ] Tebra
+- [ ] CharmHealth
+- [ ] Spruce Health
+
+## Refill 2026-12-14 — Law firms
+- [ ] Actionstep
+- [ ] Centerbase
+- [ ] Bill4Time
+
+## Refill 2026-12-14 — Real estate agents
+- [ ] kvCORE
+- [ ] Real Geeks
+- [ ] Sierra Interactive
+- [ ] BoomTown
+- [ ] Ylopo
+- [ ] Showcase IDX
+- [ ] Dotloop
+- [ ] SkySlope
+
+## Refill 2026-12-14 — Tutoring, music & activity schools
+- [ ] TutorBird
+- [ ] Teachworks
+- [ ] My Music Staff
+- [ ] Jackrabbit Class
+- [ ] Sawyer
+- [ ] Wise App
+- [ ] Oases Online
+- [ ] TutorCruncher
+- [ ] Amilia
+
+## Refill 2026-12-14 — Events & venues
+- [ ] Tripleseat
+- [ ] Perfect Venue
+- [ ] Planning Pod
+- [ ] Bizzabo
+- [ ] Cvent
+- [ ] Swoogo
+- [ ] Eventdex
+- [ ] Ticket Tailor
+- [ ] Tixr
+
+## Refill 2026-12-14 — Gyms, trades & field service
+- [ ] Gymdesk
+- [ ] Pike13
+- [ ] Walla
+- [ ] PestPac
+- [ ] SingleOps
+- [ ] Roofr
+- [ ] CompanyCam
+- [ ] FieldRoutes
