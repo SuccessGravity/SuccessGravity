@@ -144,7 +144,9 @@
     "claude cost"
    ],
    "owner": "/pricing/claude/",
-   "support": []
+   "support": [
+    "/review/claude/"
+   ]
   },
   {
    "id": "pricing:google-gemini",
@@ -156,7 +158,9 @@
     "google gemini cost"
    ],
    "owner": "/pricing/google-gemini/",
-   "support": []
+   "support": [
+    "/review/google-gemini/"
+   ]
   },
   {
    "id": "pricing:elevenlabs",
@@ -1111,6 +1115,18 @@
    ]
   },
   {
+   "id": "review:claude",
+   "queries": [
+    "claude review",
+    "is claude worth it",
+    "claude pros and cons"
+   ],
+   "owner": "/review/claude/",
+   "support": [
+    "/pricing/claude/"
+   ]
+  },
+  {
    "id": "review:clickup",
    "queries": [
     "clickup review",
@@ -1217,6 +1233,18 @@
    "owner": "/review/gamma/",
    "support": [
     "/pricing/gamma/"
+   ]
+  },
+  {
+   "id": "review:google-gemini",
+   "queries": [
+    "google gemini review",
+    "is google gemini worth it",
+    "google gemini pros and cons"
+   ],
+   "owner": "/review/google-gemini/",
+   "support": [
+    "/pricing/google-gemini/"
    ]
   },
   {
@@ -1388,7 +1416,8 @@
    ],
    "owner": "/review/notion/",
    "support": [
-    "/pricing/notion/"
+    "/pricing/notion/",
+    "/alternatives/notion/"
    ]
   },
   {
@@ -1717,6 +1746,19 @@
    ]
   },
   {
+   "id": "alternatives:notion",
+   "queries": [
+    "notion alternatives",
+    "best notion alternatives",
+    "sites like notion",
+    "cheaper than notion"
+   ],
+   "owner": "/alternatives/notion/",
+   "support": [
+    "/review/notion/"
+   ]
+  },
+  {
    "id": "alternatives:semrush",
    "queries": [
     "semrush alternatives",
@@ -1846,6 +1888,15 @@
     "chatgpt vs microsoft copilot"
    ],
    "owner": "/compare/copilot-vs-chatgpt/",
+   "support": []
+  },
+  {
+   "id": "compare:elevenlabs-vs-murf-ai",
+   "queries": [
+    "elevenlabs vs murf ai",
+    "murf ai vs elevenlabs"
+   ],
+   "owner": "/compare/elevenlabs-vs-murf-ai/",
    "support": []
   },
   {
@@ -2490,6 +2541,14 @@
     "how to set up stripe for your business"
    ],
    "owner": "/guides/stripe-payment-setup/",
+   "support": []
+  },
+  {
+   "id": "guide:wordpress-com-blog-setup",
+   "queries": [
+    "how to set up a blog on wordpress.com in 2026"
+   ],
+   "owner": "/guides/wordpress-com-blog-setup/",
    "support": []
   },
   {
