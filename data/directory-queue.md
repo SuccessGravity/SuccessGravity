@@ -2088,33 +2088,33 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Gingr
 - [x] PetExec — added; no public prices (2026-12-14)
 - [x] MoeGo
-- [ ] Time To Pet
-- [ ] Precise Petcare
-- [ ] Revelation Pets
-- [ ] DaySmart Pet
-- [ ] Kennel Connection
+- [x] Time To Pet
+- [x] Precise Petcare
+- [x] Revelation Pets
+- [x] DaySmart Pet
+- [x] Kennel Connection
 
 ## Refill 2026-12-10 — Fleet, delivery & routing
-- [ ] Fleetio
-- [ ] Samsara
-- [ ] Motive
-- [ ] Onfleet
-- [ ] Tookan
-- [ ] Routific
-- [ ] OptimoRoute
-- [ ] Circuit for Teams
-- [ ] Upper
-- [ ] Track-POD
+- [x] Fleetio
+- [x] Samsara
+- [x] Motive
+- [x] Onfleet
+- [x] Tookan
+- [x] Routific
+- [x] OptimoRoute
+- [x] Circuit for Teams — not added: getcircuit.com/teams now redirects to Spoke Dispatch (spoke.com), renamed (2026-12-15)
+- [x] Upper
+- [x] Track-POD
 
 ## Refill 2026-12-10 — Vacation rentals & lodging
-- [ ] Cloudbeds
-- [ ] Little Hotelier
-- [ ] Hostaway
-- [ ] Guesty
-- [ ] Lodgify
+- [x] Cloudbeds
+- [x] Little Hotelier
+- [x] Hostaway
+- [x] Guesty
+- [x] Lodgify
 
 ## Refill 2026-12-14 — Rentals, churches & nonprofits, construction, restaurants
-- [ ] Rentec Direct
+- [x] Rentec Direct
 - [ ] TurboTenant
 - [ ] Planning Center
 - [ ] Breeze ChMS
