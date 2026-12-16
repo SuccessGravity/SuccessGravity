@@ -194,5 +194,7 @@
    "reason": "54 impressions, 0 clicks in the 28 days to 2026-11-08"
   }
  },
- "noindex": {}
+ "noindex": {
+  "flick": {"date": "2026-12-16", "reason": "Held out of the index until the M-03 verdict (2026-12-23): price newly verified, but the page is thin (274 words) and its description template promises a free plan and a team-cost calculator the page does not have. Re-decide after the verdict (review gate 2026-12-16)."}
+ }
 }
