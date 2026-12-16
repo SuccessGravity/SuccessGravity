@@ -441,18 +441,6 @@
    "support": []
   },
   {
-   "id": "pricing:flick",
-   "queries": [
-    "flick pricing",
-    "flick price",
-    "flick plans",
-    "how much is flick",
-    "flick cost"
-   ],
-   "owner": "/pricing/flick/",
-   "support": []
-  },
-  {
    "id": "pricing:bitwarden",
    "queries": [
     "bitwarden pricing",

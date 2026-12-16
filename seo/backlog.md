@@ -41,6 +41,8 @@ Prefixes: M measurement · T titles/descriptions · S structured data · C conte
 
 ## blocked
 
+- **X-07** (2026-12-16) `scripts/build-pricing.js` description template says "See the free plan, the cost for your team size …" on every pricing page, even when the tool has no free plan or the page has no calculator (`pm` null or usage pricing): about 10 indexable pages (chargebee, fastspring, greenhouse, mattermost, plaid, pleo, stripe-billing, sumup, twilio) and `/pricing/flick/`. The title template ("Plans, Free Plan & …") has the same issue. Fix the template to mention only what the page has. Also: `finder/index.html` line ~287 has a corrupted `HUB[(top[0] || {}),{…}]` (should be `.c]`), so the finder's category-hub link never shows.
+  Blocked until the M-03 verdict (2026-12-23). Then un-hold `/pricing/flick/` (seo/index-decisions.json → noindex). Found by the review gate.
 - **T-03** (2026-12-09) `/price-watch/` is the only page with a top-10 position (6.0, 163 impressions, 1 click, CTR 0.6% in the 28 days to Dec 6; `lowCtr`). Rewrite the title and description around the latest dated price changes.
   Blocked until the M-03 verdict (2026-12-23): no page changes before then. Success: CTR above 2% at a similar position.
 - **T-01** Titles over 65 characters: 534 of 550 sitemap pages (most end in " | Success Gravity"). Google rewrites or truncates them.
