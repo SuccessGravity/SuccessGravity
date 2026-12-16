@@ -2115,31 +2115,31 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-14 — Rentals, churches & nonprofits, construction, restaurants
 - [x] Rentec Direct
-- [ ] TurboTenant
-- [ ] Planning Center
-- [ ] Breeze ChMS
-- [ ] Tithe.ly
-- [ ] Virtuous
-- [ ] Raken
-- [ ] BuildBook
-- [ ] Craftable
+- [x] TurboTenant
+- [x] Planning Center
+- [x] Breeze ChMS
+- [x] Tithe.ly
+- [x] Virtuous
+- [x] Raken
+- [x] BuildBook
+- [x] Craftable
 
 ## Refill 2026-12-14 — Photography studios
-- [ ] Studio Ninja
-- [ ] Táve
-- [ ] Pixieset
-- [ ] ShootProof
-- [ ] Pic-Time
-- [ ] Iris Works
-- [ ] Sprout Studio
+- [x] Studio Ninja
+- [x] Táve — not added: tave.com redirects to VSCO Workspace (2026-12-16)
+- [x] Pixieset
+- [x] ShootProof
+- [x] Pic-Time
+- [x] Iris Works
+- [x] Sprout Studio
 
 ## Refill 2026-12-14 — Medical, dental & therapy practices
-- [ ] NexHealth
-- [ ] Dentrix Ascend
-- [ ] tab32
-- [ ] IntakeQ
-- [ ] Tebra
-- [ ] CharmHealth
+- [x] NexHealth
+- [x] Dentrix Ascend
+- [x] tab32
+- [x] IntakeQ
+- [x] Tebra
+- [x] CharmHealth
 - [ ] Spruce Health
 
 ## Refill 2026-12-14 — Law firms
@@ -2188,3 +2188,81 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] Roofr
 - [ ] CompanyCam
 - [ ] FieldRoutes
+
+## Refill 2026-12-16 — Veterinary clinics
+- [ ] ezyVet
+- [ ] Shepherd Veterinary Software
+- [ ] Digitail
+- [ ] Vetspire
+- [ ] PetDesk
+- [ ] Covetrus Pulse
+- [ ] Provet Cloud
+
+## Refill 2026-12-16 — Chiropractic, PT & optometry
+- [ ] ChiroTouch
+- [ ] WebPT
+- [ ] Prompt Health
+- [ ] ChiroFusion
+- [ ] Eyefinity
+- [ ] Cliniko
+
+## Refill 2026-12-16 — Self storage, car wash & laundromat
+- [ ] storEDGE
+- [ ] SiteLink
+- [ ] Storable
+- [ ] DRB
+- [ ] Curb Laundry
+- [ ] Cents
+- [ ] CleanCloud
+
+## Refill 2026-12-16 — Interior design & architecture
+- [ ] Studio Designer
+- [ ] DesignFiles
+- [ ] Programa
+- [ ] Mydoma Studio
+- [ ] Monograph
+- [ ] BQE Core
+
+## Refill 2026-12-16 — Insurance agencies & mortgage
+- [ ] EZLynx
+- [ ] AgencyZoom
+- [ ] HawkSoft
+- [ ] Applied Epic
+- [ ] QQCatalyst
+- [ ] Better Agency
+- [ ] Jungo
+- [ ] Floify
+- [ ] Shape Software
+
+## Refill 2026-12-16 — Catering, bakeries & restaurants
+- [ ] Caterease
+- [ ] Total Party Planner
+- [ ] CaterZen
+- [ ] BakeSmart
+- [ ] FlexCatering
+- [ ] meez
+
+## Refill 2026-12-16 — Florists, print & merch shops
+- [ ] BloomNation
+- [ ] Floranext
+- [ ] ShopVOX
+- [ ] Printavo
+- [ ] DecoNetwork
+- [ ] OrderMyGear
+
+## Refill 2026-12-16 — Golf, marinas & campgrounds
+- [ ] Lightspeed Golf
+- [ ] foreUP
+- [ ] Club Caddie
+- [ ] Dockwa
+- [ ] Molo
+- [ ] Campspot
+- [ ] Firefly Reservations
+- [ ] ResNexus
+
+## Refill 2026-12-16 — Small-business insurance
+- [ ] Next Insurance
+- [ ] Thimble
+- [ ] Embroker
+- [ ] Vouch
+- [ ] Pie Insurance
