@@ -266,7 +266,9 @@
     "hostinger cost"
    ],
    "owner": "/pricing/hostinger/",
-   "support": []
+   "support": [
+    "/review/hostinger/"
+   ]
   },
   {
    "id": "pricing:cloudflare",
@@ -1306,6 +1308,18 @@
    "owner": "/review/hootsuite/",
    "support": [
     "/pricing/hootsuite-2/"
+   ]
+  },
+  {
+   "id": "review:hostinger",
+   "queries": [
+    "hostinger review",
+    "is hostinger worth it",
+    "hostinger pros and cons"
+   ],
+   "owner": "/review/hostinger/",
+   "support": [
+    "/pricing/hostinger/"
    ]
   },
   {
@@ -2398,6 +2412,14 @@
     "how to use elevenlabs for business"
    ],
    "owner": "/guides/elevenlabs-voice-setup/",
+   "support": []
+  },
+  {
+   "id": "guide:figma-for-beginners",
+   "queries": [
+    "how to use figma for business"
+   ],
+   "owner": "/guides/figma-for-beginners/",
    "support": []
   },
   {
