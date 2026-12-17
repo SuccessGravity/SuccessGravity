@@ -2140,38 +2140,38 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] IntakeQ
 - [x] Tebra
 - [x] CharmHealth
-- [ ] Spruce Health
+- [x] Spruce Health
 
 ## Refill 2026-12-14 — Law firms
-- [ ] Actionstep
-- [ ] Centerbase
-- [ ] Bill4Time
+- [x] Actionstep
+- [ ] Centerbase <!-- site returned 502 on 2026-12-17, retry -->
+- [ ] Bill4Time <!-- site blocks automated access (bot check) on 2026-12-17, retry -->
 
 ## Refill 2026-12-14 — Real estate agents
-- [ ] kvCORE
-- [ ] Real Geeks
-- [ ] Sierra Interactive
-- [ ] BoomTown
-- [ ] Ylopo
-- [ ] Showcase IDX
-- [ ] Dotloop
-- [ ] SkySlope
+- [x] kvCORE — not added: kvcore/insiderealestate.com now redirects to BoldTrail (renamed) (2026-12-17)
+- [x] Real Geeks
+- [x] Sierra Interactive
+- [x] BoomTown
+- [x] Ylopo
+- [x] Showcase IDX
+- [ ] Dotloop <!-- site blocks automated access (bot check) on 2026-12-17, retry -->
+- [x] SkySlope
 
 ## Refill 2026-12-14 — Tutoring, music & activity schools
-- [ ] TutorBird
-- [ ] Teachworks
-- [ ] My Music Staff
-- [ ] Jackrabbit Class
-- [ ] Sawyer
-- [ ] Wise App
-- [ ] Oases Online
-- [ ] TutorCruncher
-- [ ] Amilia
+- [x] TutorBird
+- [x] Teachworks
+- [x] My Music Staff
+- [x] Jackrabbit Class
+- [x] Sawyer
+- [x] Wise App
+- [x] Oases Online
+- [x] TutorCruncher
+- [x] Amilia
 
 ## Refill 2026-12-14 — Events & venues
-- [ ] Tripleseat
-- [ ] Perfect Venue
-- [ ] Planning Pod
+- [x] Tripleseat
+- [x] Perfect Venue
+- [x] Planning Pod
 - [ ] Bizzabo
 - [ ] Cvent
 - [ ] Swoogo
