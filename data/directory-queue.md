@@ -2144,8 +2144,8 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-14 — Law firms
 - [x] Actionstep
-- [ ] Centerbase <!-- site returned 502 on 2026-12-17, retry -->
-- [ ] Bill4Time <!-- site blocks automated access (bot check) on 2026-12-17, retry -->
+- [x] Centerbase
+- [x] Bill4Time
 
 ## Refill 2026-12-14 — Real estate agents
 - [x] kvCORE — not added: kvcore/insiderealestate.com now redirects to BoldTrail (renamed) (2026-12-17)
@@ -2154,7 +2154,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] BoomTown
 - [x] Ylopo
 - [x] Showcase IDX
-- [ ] Dotloop <!-- site blocks automated access (bot check) on 2026-12-17, retry -->
+- [ ] Dotloop <!-- site blocks automated access (403) on 2026-12-17 and 2026-12-18, retry -->
 - [x] SkySlope
 
 ## Refill 2026-12-14 — Tutoring, music & activity schools
@@ -2172,30 +2172,30 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Tripleseat
 - [x] Perfect Venue
 - [x] Planning Pod
-- [ ] Bizzabo
-- [ ] Cvent
-- [ ] Swoogo
-- [ ] Eventdex
-- [ ] Ticket Tailor
-- [ ] Tixr
+- [x] Bizzabo
+- [x] Cvent
+- [x] Swoogo
+- [x] Eventdex
+- [x] Ticket Tailor
+- [ ] Tixr <!-- site blocks automated access (403) on 2026-12-18, retry -->
 
 ## Refill 2026-12-14 — Gyms, trades & field service
-- [ ] Gymdesk
-- [ ] Pike13
-- [ ] Walla
-- [ ] PestPac
-- [ ] SingleOps
-- [ ] Roofr
-- [ ] CompanyCam
-- [ ] FieldRoutes
+- [x] Gymdesk
+- [x] Pike13
+- [x] Walla
+- [x] PestPac
+- [x] SingleOps
+- [x] Roofr
+- [x] CompanyCam
+- [x] FieldRoutes
 
 ## Refill 2026-12-16 — Veterinary clinics
-- [ ] ezyVet
-- [ ] Shepherd Veterinary Software
-- [ ] Digitail
-- [ ] Vetspire
-- [ ] PetDesk
-- [ ] Covetrus Pulse
+- [x] ezyVet
+- [x] Shepherd Veterinary Software
+- [ ] Digitail <!-- site blocks automated access (403) on 2026-12-18, retry -->
+- [x] Vetspire
+- [x] PetDesk
+- [x] Covetrus Pulse
 - [ ] Provet Cloud
 
 ## Refill 2026-12-16 — Chiropractic, PT & optometry
