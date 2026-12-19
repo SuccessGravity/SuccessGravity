@@ -2154,7 +2154,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] BoomTown
 - [x] Ylopo
 - [x] Showcase IDX
-- [ ] Dotloop <!-- site blocks automated access (403) on 2026-12-17 and 2026-12-18, retry -->
+- [x] Dotloop — not added: site blocked automated access (403) on 2026-12-17, 2026-12-18 and 2026-12-19
 - [x] SkySlope
 
 ## Refill 2026-12-14 — Tutoring, music & activity schools
@@ -2177,7 +2177,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Swoogo
 - [x] Eventdex
 - [x] Ticket Tailor
-- [ ] Tixr <!-- site blocks automated access (403) on 2026-12-18, retry -->
+- [ ] Tixr <!-- site blocks automated access (403) on 2026-12-18 and 2026-12-19, retry -->
 
 ## Refill 2026-12-14 — Gyms, trades & field service
 - [x] Gymdesk
@@ -2192,43 +2192,43 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 ## Refill 2026-12-16 — Veterinary clinics
 - [x] ezyVet
 - [x] Shepherd Veterinary Software
-- [ ] Digitail <!-- site blocks automated access (403) on 2026-12-18, retry -->
+- [ ] Digitail <!-- site blocks automated access (403) on 2026-12-18 and 2026-12-19, retry -->
 - [x] Vetspire
 - [x] PetDesk
 - [x] Covetrus Pulse
-- [ ] Provet Cloud
+- [x] Provet Cloud — added as Provet (provet.cloud now redirects to provet.com)
 
 ## Refill 2026-12-16 — Chiropractic, PT & optometry
-- [ ] ChiroTouch
-- [ ] WebPT
-- [ ] Prompt Health
-- [ ] ChiroFusion
-- [ ] Eyefinity
-- [ ] Cliniko
+- [x] ChiroTouch
+- [x] WebPT
+- [x] Prompt Health
+- [x] ChiroFusion — not added: chirofusion.com shows a "domain coming soon" placeholder (2026-12-19)
+- [ ] Eyefinity <!-- site blocks automated access (403) on 2026-12-19, retry -->
+- [x] Cliniko
 
 ## Refill 2026-12-16 — Self storage, car wash & laundromat
-- [ ] storEDGE
-- [ ] SiteLink
-- [ ] Storable
-- [ ] DRB
-- [ ] Curb Laundry
-- [ ] Cents
-- [ ] CleanCloud
+- [x] storEDGE — added as Storable Edge (renamed)
+- [x] SiteLink — added as Sitelink
+- [x] Storable — covered by the Storable Edge and Sitelink entries
+- [x] DRB
+- [x] Curb Laundry — added as Curbside Laundries
+- [x] Cents
+- [x] CleanCloud
 
 ## Refill 2026-12-16 — Interior design & architecture
-- [ ] Studio Designer
-- [ ] DesignFiles
-- [ ] Programa
-- [ ] Mydoma Studio
-- [ ] Monograph
-- [ ] BQE Core
+- [x] Studio Designer
+- [x] DesignFiles
+- [x] Programa
+- [x] Mydoma Studio — not added: mydoma.com redirects to a domain-sale page (2026-12-19)
+- [x] Monograph
+- [x] BQE Core
 
 ## Refill 2026-12-16 — Insurance agencies & mortgage
-- [ ] EZLynx
-- [ ] AgencyZoom
-- [ ] HawkSoft
-- [ ] Applied Epic
-- [ ] QQCatalyst
+- [x] EZLynx
+- [x] AgencyZoom
+- [x] HawkSoft
+- [x] Applied Epic
+- [x] QQCatalyst — not added: qqcatalyst.com does not resolve (2026-12-19)
 - [ ] Better Agency
 - [ ] Jungo
 - [ ] Floify
@@ -2266,3 +2266,81 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [ ] Embroker
 - [ ] Vouch
 - [ ] Pie Insurance
+
+## Refill 2026-12-19 — Loyalty, referrals, forms & e-signature
+- [ ] Yotpo Loyalty
+- [ ] Rise.ai
+- [ ] Talon.One
+- [ ] Open Loyalty
+- [ ] Perspective Funnels
+- [ ] NorthOne
+- [ ] Formsort
+- [ ] Yousign
+- [ ] OneSpan Sign
+- [ ] Foxit eSign
+- [ ] Causal
+- [ ] Bettermode
+- [ ] Rize
+- [ ] QuickBooks Time
+- [ ] SkuVault
+- [ ] Craftybase
+
+## Refill 2026-12-19 — Auto repair & dealerships
+- [ ] Mechanic Desk
+- [ ] DealerSocket
+- [ ] Frazer
+- [ ] Tekion
+
+## Refill 2026-12-19 — Childcare
+- [ ] Famly
+- [ ] Sandbox Software
+
+## Refill 2026-12-19 — Breweries, wineries & farms
+- [ ] Ekos
+- [ ] Orchestrated Beer
+- [ ] Commerce7
+- [ ] WineDirect
+- [ ] Vintrace
+- [ ] InnoVint
+- [ ] Farmbrite
+- [ ] Tend
+- [ ] Local Line
+- [ ] Barn2Door
+- [ ] GrazeCart
+
+## Refill 2026-12-19 — Funeral homes
+- [ ] Passare
+- [ ] SRS Computing
+- [ ] FrontRunner
+- [ ] Tribute Technology
+
+## Refill 2026-12-19 — Moving companies & accounting firms
+- [ ] SmartMoving
+- [ ] Supermove
+- [ ] MoveitPro
+- [ ] Suralink
+
+## Refill 2026-12-19 — Staffing & recruiting agencies
+- [ ] Bullhorn
+- [ ] JobAdder
+- [ ] Crelate
+- [ ] Recruit CRM
+- [ ] Vincere
+- [ ] Avionté
+- [ ] CATS
+
+## Refill 2026-12-19 — Salons & wellness studios
+- [ ] Meevo
+- [ ] Momence
+
+## Refill 2026-12-19 — Freight & travel agencies
+- [ ] Rose Rocket
+- [ ] Tai TMS
+- [ ] Alvys
+- [ ] Ascend TMS
+- [ ] Truckbase
+- [ ] Travefy
+- [ ] TravelJoy
+- [ ] Tern
+- [ ] Umapped
+- [ ] AXUS
