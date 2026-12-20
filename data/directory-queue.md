@@ -2177,7 +2177,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Swoogo
 - [x] Eventdex
 - [x] Ticket Tailor
-- [ ] Tixr <!-- site blocks automated access (403) on 2026-12-18 and 2026-12-19, retry -->
+- [x] Tixr — not added: tixr.com returned 403 to automated reads on 2026-12-18, 2026-12-19 and 2026-12-20
 
 ## Refill 2026-12-14 — Gyms, trades & field service
 - [x] Gymdesk
@@ -2192,7 +2192,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 ## Refill 2026-12-16 — Veterinary clinics
 - [x] ezyVet
 - [x] Shepherd Veterinary Software
-- [ ] Digitail <!-- site blocks automated access (403) on 2026-12-18 and 2026-12-19, retry -->
+- [x] Digitail — added (plans page lists no prices)
 - [x] Vetspire
 - [x] PetDesk
 - [x] Covetrus Pulse
@@ -2203,7 +2203,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] WebPT
 - [x] Prompt Health
 - [x] ChiroFusion — not added: chirofusion.com shows a "domain coming soon" placeholder (2026-12-19)
-- [ ] Eyefinity <!-- site blocks automated access (403) on 2026-12-19, retry -->
+- [x] Eyefinity
 - [x] Cliniko
 
 ## Refill 2026-12-16 — Self storage, car wash & laundromat
@@ -2229,31 +2229,31 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] HawkSoft
 - [x] Applied Epic
 - [x] QQCatalyst — not added: qqcatalyst.com does not resolve (2026-12-19)
-- [ ] Better Agency
-- [ ] Jungo
-- [ ] Floify
-- [ ] Shape Software
+- [x] Better Agency
+- [x] Jungo — added with ijungo.com (jungo.com is a different company)
+- [x] Floify
+- [x] Shape Software — added with setshape.com (shapesoftware.com is unrelated crystallography software)
 
 ## Refill 2026-12-16 — Catering, bakeries & restaurants
-- [ ] Caterease
-- [ ] Total Party Planner
-- [ ] CaterZen
-- [ ] BakeSmart
-- [ ] FlexCatering
-- [ ] meez
+- [x] Caterease
+- [x] Total Party Planner
+- [x] CaterZen
+- [x] BakeSmart
+- [x] FlexCatering — added as Flex Catering
+- [x] meez
 
 ## Refill 2026-12-16 — Florists, print & merch shops
-- [ ] BloomNation
-- [ ] Floranext
-- [ ] ShopVOX
-- [ ] Printavo
-- [ ] DecoNetwork
-- [ ] OrderMyGear
+- [x] BloomNation
+- [x] Floranext
+- [x] ShopVOX
+- [x] Printavo
+- [x] DecoNetwork
+- [x] OrderMyGear
 
 ## Refill 2026-12-16 — Golf, marinas & campgrounds
-- [ ] Lightspeed Golf
-- [ ] foreUP
-- [ ] Club Caddie
+- [x] Lightspeed Golf
+- [ ] foreUP <!-- foreupgolf.com returned 502 on 2026-12-20, retry -->
+- [x] Club Caddie
 - [ ] Dockwa
 - [ ] Molo
 - [ ] Campspot
