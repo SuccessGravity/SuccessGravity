@@ -2252,61 +2252,61 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-16 — Golf, marinas & campgrounds
 - [x] Lightspeed Golf
-- [ ] foreUP <!-- foreupgolf.com returned 502 on 2026-12-20, retry -->
+- [ ] foreUP <!-- foreupgolf.com loads but shows no pricing (2026-12-21), retry -->
 - [x] Club Caddie
-- [ ] Dockwa
-- [ ] Molo
-- [ ] Campspot
-- [ ] Firefly Reservations
-- [ ] ResNexus
+- [ ] Dockwa <!-- 403 to automated reads on 2026-12-21, retry -->
+- [x] Molo — not added: molo.com is a children's clothing brand and molopro.com is a parked domain (2026-12-21)
+- [ ] Campspot <!-- 403 to automated reads on 2026-12-21, retry -->
+- [x] Firefly Reservations
+- [ ] ResNexus <!-- resnexus.com returned an empty page on 2026-12-21, retry -->
 
 ## Refill 2026-12-16 — Small-business insurance
-- [ ] Next Insurance
-- [ ] Thimble
-- [ ] Embroker
-- [ ] Vouch
-- [ ] Pie Insurance
+- [x] Next Insurance — added as NEXT Insurance
+- [ ] Thimble <!-- thimble.com 403 on 2026-12-21, retry -->
+- [x] Embroker
+- [x] Vouch
+- [x] Pie Insurance
 
 ## Refill 2026-12-19 — Loyalty, referrals, forms & e-signature
-- [ ] Yotpo Loyalty
-- [ ] Rise.ai
-- [ ] Talon.One
-- [ ] Open Loyalty
-- [ ] Perspective Funnels
-- [ ] NorthOne
-- [ ] Formsort
-- [ ] Yousign
-- [ ] OneSpan Sign
-- [ ] Foxit eSign
-- [ ] Causal
-- [ ] Bettermode
-- [ ] Rize
-- [ ] QuickBooks Time
-- [ ] SkuVault
-- [ ] Craftybase
+- [x] Yotpo Loyalty — dup (Yotpo)
+- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-21, retry -->
+- [x] Talon.One
+- [x] Open Loyalty
+- [x] Perspective Funnels — dup (Perspective)
+- [x] NorthOne — not added: northone.com now redirects to relayfi.com (Relay) (2026-12-21)
+- [x] Formsort
+- [x] Yousign — not added: yousign.com now redirects to youtrust.com (renamed Youtrust) (2026-12-21)
+- [x] OneSpan Sign — dup (OneSpan)
+- [x] Foxit eSign — dup (Foxit)
+- [x] Causal — not added: causal.app now redirects to lucanet.com (acquired by LucaNet) (2026-12-21)
+- [x] Bettermode
+- [x] Rize
+- [ ] QuickBooks Time <!-- quickbooks.intuit.com connection failed on 2026-12-21, retry -->
+- [ ] SkuVault <!-- skuvault.com 403 on 2026-12-21, retry -->
+- [x] Craftybase — dup: renamed Stocksmith, see earlier note
 
 ## Refill 2026-12-19 — Auto repair & dealerships
-- [ ] Mechanic Desk
-- [ ] DealerSocket
-- [ ] Frazer
-- [ ] Tekion
+- [x] Mechanic Desk
+- [x] DealerSocket
+- [ ] Frazer <!-- frazer.com pricing page lists no prices (2026-12-21), retry -->
+- [x] Tekion
 
 ## Refill 2026-12-19 — Childcare
-- [ ] Famly
-- [ ] Sandbox Software
+- [x] Famly
+- [ ] Sandbox Software <!-- sandboxsoftware.com connection failed on 2026-12-21, retry -->
 
 ## Refill 2026-12-19 — Breweries, wineries & farms
-- [ ] Ekos
-- [ ] Orchestrated Beer
-- [ ] Commerce7
-- [ ] WineDirect
-- [ ] Vintrace
-- [ ] InnoVint
-- [ ] Farmbrite
-- [ ] Tend
-- [ ] Local Line
-- [ ] Barn2Door
-- [ ] GrazeCart
+- [ ] Ekos <!-- goekos.com 403 on 2026-12-21, retry -->
+- [ ] Orchestrated Beer <!-- orchestratedbeer.com connection failed on 2026-12-21, retry -->
+- [x] Commerce7
+- [x] WineDirect
+- [ ] Vintrace <!-- vintrace.com now redirects to encompasstech.com/vintrace (pricing 404) on 2026-12-21, retry -->
+- [ ] InnoVint <!-- innovint.us/pricing 404 on 2026-12-21, retry -->
+- [x] Farmbrite
+- [ ] Tend <!-- tend.ag/pricing 404 on 2026-12-21, retry -->
+- [x] Local Line
+- [x] Barn2Door
+- [x] GrazeCart
 
 ## Refill 2026-12-19 — Funeral homes
 - [ ] Passare
