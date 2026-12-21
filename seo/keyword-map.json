@@ -1373,6 +1373,18 @@
    ]
   },
   {
+   "id": "review:lendingtree",
+   "queries": [
+    "lendingtree business loans review",
+    "is lendingtree business loans worth it",
+    "lendingtree business loans pros and cons"
+   ],
+   "owner": "/review/lendingtree/",
+   "support": [
+    "/pricing/lendingtree/"
+   ]
+  },
+  {
    "id": "review:mailchimp",
    "queries": [
     "mailchimp review",
@@ -1381,7 +1393,8 @@
    ],
    "owner": "/review/mailchimp/",
    "support": [
-    "/pricing/mailchimp/"
+    "/pricing/mailchimp/",
+    "/alternatives/mailchimp/"
    ]
   },
   {
@@ -1444,6 +1457,18 @@
    "owner": "/review/opusclip/",
    "support": [
     "/pricing/opusclip/"
+   ]
+  },
+  {
+   "id": "review:perplexity",
+   "queries": [
+    "perplexity review",
+    "is perplexity worth it",
+    "perplexity pros and cons"
+   ],
+   "owner": "/review/perplexity/",
+   "support": [
+    "/pricing/perplexity/"
    ]
   },
   {
@@ -1747,6 +1772,19 @@
    ]
   },
   {
+   "id": "alternatives:mailchimp",
+   "queries": [
+    "mailchimp alternatives",
+    "best mailchimp alternatives",
+    "sites like mailchimp",
+    "cheaper than mailchimp"
+   ],
+   "owner": "/alternatives/mailchimp/",
+   "support": [
+    "/review/mailchimp/"
+   ]
+  },
+  {
    "id": "alternatives:mailmodo",
    "queries": [
     "mailmodo alternatives",
@@ -1932,6 +1970,15 @@
    "support": []
   },
   {
+   "id": "compare:hubspot-vs-salesforce",
+   "queries": [
+    "hubspot vs salesforce",
+    "salesforce vs hubspot"
+   ],
+   "owner": "/compare/hubspot-vs-salesforce/",
+   "support": []
+  },
+  {
    "id": "compare:jasper-vs-writesonic",
    "queries": [
     "jasper vs writesonic",
@@ -2082,6 +2129,15 @@
     "top free business tools"
    ],
    "owner": "/best/best-free-business-tools/",
+   "support": []
+  },
+  {
+   "id": "best:best-influencer-marketing-platforms",
+   "queries": [
+    "best influencer marketing platforms",
+    "top influencer marketing platforms"
+   ],
+   "owner": "/best/best-influencer-marketing-platforms/",
    "support": []
   },
   {
@@ -2420,6 +2476,14 @@
     "how to use figma for business"
    ],
    "owner": "/guides/figma-for-beginners/",
+   "support": []
+  },
+  {
+   "id": "guide:gamma-ai-presentations",
+   "queries": [
+    "how to create a presentation with gamma ai"
+   ],
+   "owner": "/guides/gamma-ai-presentations/",
    "support": []
   },
   {
