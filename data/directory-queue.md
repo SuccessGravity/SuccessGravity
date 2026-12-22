@@ -2252,24 +2252,24 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-16 — Golf, marinas & campgrounds
 - [x] Lightspeed Golf
-- [ ] foreUP <!-- foreupgolf.com loads but shows no pricing (2026-12-21), retry -->
+- [x] foreUP
 - [x] Club Caddie
-- [ ] Dockwa <!-- 403 to automated reads on 2026-12-21, retry -->
+- [ ] Dockwa <!-- 403 to automated reads on 2026-12-22, retry -->
 - [x] Molo — not added: molo.com is a children's clothing brand and molopro.com is a parked domain (2026-12-21)
-- [ ] Campspot <!-- 403 to automated reads on 2026-12-21, retry -->
+- [x] Campspot
 - [x] Firefly Reservations
-- [ ] ResNexus <!-- resnexus.com returned an empty page on 2026-12-21, retry -->
+- [x] ResNexus
 
 ## Refill 2026-12-16 — Small-business insurance
 - [x] Next Insurance — added as NEXT Insurance
-- [ ] Thimble <!-- thimble.com 403 on 2026-12-21, retry -->
+- [ ] Thimble <!-- thimble.com 403 on 2026-12-22, retry -->
 - [x] Embroker
 - [x] Vouch
 - [x] Pie Insurance
 
 ## Refill 2026-12-19 — Loyalty, referrals, forms & e-signature
 - [x] Yotpo Loyalty — dup (Yotpo)
-- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-21, retry -->
+- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-22, retry -->
 - [x] Talon.One
 - [x] Open Loyalty
 - [x] Perspective Funnels — dup (Perspective)
@@ -2281,66 +2281,142 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Causal — not added: causal.app now redirects to lucanet.com (acquired by LucaNet) (2026-12-21)
 - [x] Bettermode
 - [x] Rize
-- [ ] QuickBooks Time <!-- quickbooks.intuit.com connection failed on 2026-12-21, retry -->
-- [ ] SkuVault <!-- skuvault.com 403 on 2026-12-21, retry -->
+- [ ] QuickBooks Time <!-- quickbooks.intuit.com connection failed on 2026-12-22, retry -->
+- [x] SkuVault — not added: skuvault.com pricing now redirects to linnworks.com (2026-12-22)
 - [x] Craftybase — dup: renamed Stocksmith, see earlier note
 
 ## Refill 2026-12-19 — Auto repair & dealerships
 - [x] Mechanic Desk
 - [x] DealerSocket
-- [ ] Frazer <!-- frazer.com pricing page lists no prices (2026-12-21), retry -->
+- [x] Frazer
 - [x] Tekion
 
 ## Refill 2026-12-19 — Childcare
 - [x] Famly
-- [ ] Sandbox Software <!-- sandboxsoftware.com connection failed on 2026-12-21, retry -->
+- [ ] Sandbox Software <!-- sandboxsoftware.com connection failed on 2026-12-22, retry -->
 
 ## Refill 2026-12-19 — Breweries, wineries & farms
-- [ ] Ekos <!-- goekos.com 403 on 2026-12-21, retry -->
-- [ ] Orchestrated Beer <!-- orchestratedbeer.com connection failed on 2026-12-21, retry -->
+- [ ] Ekos <!-- goekos.com 403 on 2026-12-22, retry -->
+- [ ] Orchestrated Beer <!-- orchestratedbeer.com connection failed on 2026-12-22, retry -->
 - [x] Commerce7
 - [x] WineDirect
-- [ ] Vintrace <!-- vintrace.com now redirects to encompasstech.com/vintrace (pricing 404) on 2026-12-21, retry -->
-- [ ] InnoVint <!-- innovint.us/pricing 404 on 2026-12-21, retry -->
+- [ ] Vintrace <!-- vintrace.com now redirects to encompasstech.com/vintrace (pricing 404) on 2026-12-22, retry -->
+- [x] InnoVint
 - [x] Farmbrite
-- [ ] Tend <!-- tend.ag/pricing 404 on 2026-12-21, retry -->
+- [x] Tend
 - [x] Local Line
 - [x] Barn2Door
 - [x] GrazeCart
 
 ## Refill 2026-12-19 — Funeral homes
-- [ ] Passare
-- [ ] SRS Computing
-- [ ] FrontRunner
-- [ ] Tribute Technology
+- [x] Passare
+- [x] SRS Computing — dup: srscomputing.com now redirects to Tribute Technology (2026-12-22)
+- [x] FrontRunner — not added: now part of Tribute Technology, listed separately (2026-12-22)
+- [x] Tribute Technology
 
 ## Refill 2026-12-19 — Moving companies & accounting firms
-- [ ] SmartMoving
-- [ ] Supermove
-- [ ] MoveitPro
-- [ ] Suralink
+- [x] SmartMoving
+- [x] Supermove
+- [x] MoveitPro
+- [x] Suralink
 
 ## Refill 2026-12-19 — Staffing & recruiting agencies
-- [ ] Bullhorn
-- [ ] JobAdder
-- [ ] Crelate
-- [ ] Recruit CRM
-- [ ] Vincere
-- [ ] Avionté
-- [ ] CATS
+- [x] Bullhorn
+- [x] JobAdder
+- [x] Crelate
+- [x] Recruit CRM
+- [ ] Vincere <!-- vincere.io 403 on 2026-12-22, retry -->
+- [x] Avionté — added as Avionte
+- [x] CATS
 
 ## Refill 2026-12-19 — Salons & wellness studios
-- [ ] Meevo
-- [ ] Momence
+- [x] Meevo
+- [x] Momence
 
 ## Refill 2026-12-19 — Freight & travel agencies
 - [ ] Rose Rocket
 - [ ] Tai TMS
-- [ ] Alvys
-- [ ] Ascend TMS
+- [ ] Alvys <!-- alvys.com 403 on 2026-12-22, retry -->
+- [ ] Ascend TMS <!-- ascendtms.com shows only a login page on 2026-12-22, retry -->
 - [ ] Truckbase
 - [ ] Travefy
 - [ ] TravelJoy
 - [ ] Tern
-- [ ] Umapped
+- [x] Umapped — not added: discontinued October 8, 2025 per umapped.com (2026-12-22)
 - [ ] AXUS
+
+## Refill 2026-12-22 — Tours & travel agencies
+- [ ] FareHarbor
+- [ ] Peek Pro
+- [ ] Rezdy
+- [ ] Checkfront
+- [ ] Bokun
+- [ ] Xola
+- [ ] Zaui
+- [ ] TrekkSoft
+- [ ] Regiondo
+- [ ] Safari Portal
+
+## Refill 2026-12-22 — Trucking & freight
+- [ ] TruckingOffice
+- [ ] Rigbooks
+- [ ] TruckLogics
+- [ ] Toro TMS
+- [ ] PCS Software
+- [ ] McLeod Software
+- [ ] Turvo
+- [ ] DAT One
+- [ ] Truckstop
+- [ ] Freightview
+
+## Refill 2026-12-22 — Staffing & recruiting
+- [ ] Recruiterflow
+- [ ] TrackerRMS
+- [ ] PCRecruiter
+- [ ] Top Echelon
+- [ ] TempWorks
+- [ ] Ceipal
+- [ ] Firefish
+- [ ] Gem
+- [ ] Hireflix
+
+## Refill 2026-12-22 — Moving companies & repair shops
+- [ ] Movegistics
+- [ ] MoverBase
+- [ ] MoveBoard
+- [ ] Elromco
+- [ ] Vonigo
+- [ ] RepairDesk
+- [ ] RepairQ
+- [ ] RO App
+- [ ] Hubtiger
+
+## Refill 2026-12-22 — Camps, sports & dance
+- [ ] CampMinder
+- [ ] CampBrain
+- [ ] TeamSnap
+- [ ] LeagueApps
+- [ ] SportsEngine
+- [ ] iClassPro
+- [ ] DanceStudio-Pro
+- [ ] UltraCamp
+
+## Refill 2026-12-22 — Pool service & security guards
+- [ ] Skimmer
+- [ ] Pool Brain
+- [ ] Briostack
+- [ ] TrackTik
+- [ ] Silvertrac
+- [ ] Belfry
+
+## Refill 2026-12-22 — Consignment, rental & job shops
+- [ ] SimpleConsign
+- [ ] Ricochet
+- [ ] ConsignCloud
+- [ ] Booqable
+- [ ] ProShop ERP
+- [ ] Paperless Parts
+
+## Refill 2026-12-22 — Home care
+- [ ] AxisCare
+- [ ] CareSmartz360
