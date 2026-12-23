@@ -2254,7 +2254,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Lightspeed Golf
 - [x] foreUP
 - [x] Club Caddie
-- [ ] Dockwa <!-- 403 to automated reads on 2026-12-22, retry -->
+- [ ] Dockwa <!-- 403 to automated reads on 2026-12-23, retry -->
 - [x] Molo — not added: molo.com is a children's clothing brand and molopro.com is a parked domain (2026-12-21)
 - [x] Campspot
 - [x] Firefly Reservations
@@ -2262,14 +2262,14 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-16 — Small-business insurance
 - [x] Next Insurance — added as NEXT Insurance
-- [ ] Thimble <!-- thimble.com 403 on 2026-12-22, retry -->
+- [ ] Thimble <!-- thimble.com 403 on 2026-12-23, retry -->
 - [x] Embroker
 - [x] Vouch
 - [x] Pie Insurance
 
 ## Refill 2026-12-19 — Loyalty, referrals, forms & e-signature
 - [x] Yotpo Loyalty — dup (Yotpo)
-- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-22, retry -->
+- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-23, retry -->
 - [x] Talon.One
 - [x] Open Loyalty
 - [x] Perspective Funnels — dup (Perspective)
@@ -2281,7 +2281,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Causal — not added: causal.app now redirects to lucanet.com (acquired by LucaNet) (2026-12-21)
 - [x] Bettermode
 - [x] Rize
-- [ ] QuickBooks Time <!-- quickbooks.intuit.com connection failed on 2026-12-22, retry -->
+- [ ] QuickBooks Time <!-- quickbooks.intuit.com connection failed on 2026-12-23, retry -->
 - [x] SkuVault — not added: skuvault.com pricing now redirects to linnworks.com (2026-12-22)
 - [x] Craftybase — dup: renamed Stocksmith, see earlier note
 
@@ -2293,14 +2293,14 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-19 — Childcare
 - [x] Famly
-- [ ] Sandbox Software <!-- sandboxsoftware.com connection failed on 2026-12-22, retry -->
+- [ ] Sandbox Software <!-- sandboxsoftware.com connection failed on 2026-12-23, retry -->
 
 ## Refill 2026-12-19 — Breweries, wineries & farms
-- [ ] Ekos <!-- goekos.com 403 on 2026-12-22, retry -->
-- [ ] Orchestrated Beer <!-- orchestratedbeer.com connection failed on 2026-12-22, retry -->
+- [ ] Ekos <!-- goekos.com 403 on 2026-12-23, retry -->
+- [ ] Orchestrated Beer <!-- orchestratedbeer.com connection failed on 2026-12-23, retry -->
 - [x] Commerce7
 - [x] WineDirect
-- [ ] Vintrace <!-- vintrace.com now redirects to encompasstech.com/vintrace (pricing 404) on 2026-12-22, retry -->
+- [x] Vintrace
 - [x] InnoVint
 - [x] Farmbrite
 - [x] Tend
@@ -2325,7 +2325,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] JobAdder
 - [x] Crelate
 - [x] Recruit CRM
-- [ ] Vincere <!-- vincere.io 403 on 2026-12-22, retry -->
+- [ ] Vincere <!-- vincere.io 403 on 2026-12-23, retry -->
 - [x] Avionté — added as Avionte
 - [x] CATS
 
@@ -2334,33 +2334,33 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Momence
 
 ## Refill 2026-12-19 — Freight & travel agencies
-- [ ] Rose Rocket
-- [ ] Tai TMS
-- [ ] Alvys <!-- alvys.com 403 on 2026-12-22, retry -->
-- [ ] Ascend TMS <!-- ascendtms.com shows only a login page on 2026-12-22, retry -->
-- [ ] Truckbase
-- [ ] Travefy
-- [ ] TravelJoy
-- [ ] Tern
+- [x] Rose Rocket
+- [x] Tai TMS — added as Descartes Tai TMS
+- [ ] Alvys <!-- alvys.com 403 on 2026-12-23, retry -->
+- [ ] Ascend TMS <!-- ascendtms.com shows only a login page on 2026-12-23, retry -->
+- [x] Truckbase
+- [x] Travefy
+- [x] TravelJoy
+- [x] Tern
 - [x] Umapped — not added: discontinued October 8, 2025 per umapped.com (2026-12-22)
-- [ ] AXUS
+- [x] AXUS — added as AXUS Travel App
 
 ## Refill 2026-12-22 — Tours & travel agencies
-- [ ] FareHarbor
-- [ ] Peek Pro
-- [ ] Rezdy
-- [ ] Checkfront
-- [ ] Bokun
-- [ ] Xola
-- [ ] Zaui
-- [ ] TrekkSoft
-- [ ] Regiondo
-- [ ] Safari Portal
+- [x] FareHarbor
+- [x] Peek Pro
+- [x] Rezdy
+- [x] Checkfront
+- [x] Bokun
+- [x] Xola
+- [x] Zaui
+- [x] TrekkSoft
+- [x] Regiondo
+- [x] Safari Portal
 
 ## Refill 2026-12-22 — Trucking & freight
 - [ ] TruckingOffice
-- [ ] Rigbooks
-- [ ] TruckLogics
+- [x] Rigbooks
+- [x] TruckLogics
 - [ ] Toro TMS
 - [ ] PCS Software
 - [ ] McLeod Software
