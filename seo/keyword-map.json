@@ -1571,6 +1571,18 @@
    ]
   },
   {
+   "id": "review:stripe",
+   "queries": [
+    "stripe review",
+    "is stripe worth it",
+    "stripe pros and cons"
+   ],
+   "owner": "/review/stripe/",
+   "support": [
+    "/pricing/stripe/"
+   ]
+  },
+  {
    "id": "review:surfer-seo",
    "queries": [
     "surfer seo review",
@@ -2508,6 +2520,14 @@
     "how to set up hootsuite for social media management"
    ],
    "owner": "/guides/hootsuite-social-media-setup/",
+   "support": []
+  },
+  {
+   "id": "guide:how-to-set-up-calendly-scheduling",
+   "queries": [
+    "how to set up calendly for client bookings"
+   ],
+   "owner": "/guides/how-to-set-up-calendly-scheduling/",
    "support": []
   },
   {
