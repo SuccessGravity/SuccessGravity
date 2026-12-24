@@ -2254,7 +2254,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Lightspeed Golf
 - [x] foreUP
 - [x] Club Caddie
-- [ ] Dockwa <!-- 403 to automated reads on 2026-12-23, retry -->
+- [ ] Dockwa <!-- 403 to automated reads on 2026-12-24, retry -->
 - [x] Molo — not added: molo.com is a children's clothing brand and molopro.com is a parked domain (2026-12-21)
 - [x] Campspot
 - [x] Firefly Reservations
@@ -2262,14 +2262,14 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-16 — Small-business insurance
 - [x] Next Insurance — added as NEXT Insurance
-- [ ] Thimble <!-- thimble.com 403 on 2026-12-23, retry -->
+- [ ] Thimble <!-- thimble.com 403 on 2026-12-24, retry -->
 - [x] Embroker
 - [x] Vouch
 - [x] Pie Insurance
 
 ## Refill 2026-12-19 — Loyalty, referrals, forms & e-signature
 - [x] Yotpo Loyalty — dup (Yotpo)
-- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-23, retry -->
+- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-24, retry -->
 - [x] Talon.One
 - [x] Open Loyalty
 - [x] Perspective Funnels — dup (Perspective)
@@ -2281,7 +2281,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Causal — not added: causal.app now redirects to lucanet.com (acquired by LucaNet) (2026-12-21)
 - [x] Bettermode
 - [x] Rize
-- [ ] QuickBooks Time <!-- quickbooks.intuit.com connection failed on 2026-12-23, retry -->
+- [ ] QuickBooks Time <!-- quickbooks.intuit.com connection failed on 2026-12-24, retry -->
 - [x] SkuVault — not added: skuvault.com pricing now redirects to linnworks.com (2026-12-22)
 - [x] Craftybase — dup: renamed Stocksmith, see earlier note
 
@@ -2293,11 +2293,11 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-19 — Childcare
 - [x] Famly
-- [ ] Sandbox Software <!-- sandboxsoftware.com connection failed on 2026-12-23, retry -->
+- [ ] Sandbox Software <!-- sandboxsoftware.com connection failed on 2026-12-24, retry -->
 
 ## Refill 2026-12-19 — Breweries, wineries & farms
-- [ ] Ekos <!-- goekos.com 403 on 2026-12-23, retry -->
-- [ ] Orchestrated Beer <!-- orchestratedbeer.com connection failed on 2026-12-23, retry -->
+- [ ] Ekos <!-- goekos.com 403 on 2026-12-24, retry -->
+- [ ] Orchestrated Beer <!-- orchestratedbeer.com connection failed on 2026-12-24, retry -->
 - [x] Commerce7
 - [x] WineDirect
 - [x] Vintrace
@@ -2325,7 +2325,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] JobAdder
 - [x] Crelate
 - [x] Recruit CRM
-- [ ] Vincere <!-- vincere.io 403 on 2026-12-23, retry -->
+- [ ] Vincere <!-- vincere.io 403 on 2026-12-24, retry -->
 - [x] Avionté — added as Avionte
 - [x] CATS
 
@@ -2336,8 +2336,8 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 ## Refill 2026-12-19 — Freight & travel agencies
 - [x] Rose Rocket
 - [x] Tai TMS — added as Descartes Tai TMS
-- [ ] Alvys <!-- alvys.com 403 on 2026-12-23, retry -->
-- [ ] Ascend TMS <!-- ascendtms.com shows only a login page on 2026-12-23, retry -->
+- [ ] Alvys <!-- alvys.com 403 on 2026-12-24, retry -->
+- [ ] Ascend TMS <!-- ascendtms.com shows only a login page on 2026-12-24, retry -->
 - [x] Truckbase
 - [x] Travefy
 - [x] TravelJoy
@@ -2358,35 +2358,35 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Safari Portal
 
 ## Refill 2026-12-22 — Trucking & freight
-- [ ] TruckingOffice
+- [ ] TruckingOffice <!-- truckingoffice.com 403 on 2026-12-24, retry -->
 - [x] Rigbooks
 - [x] TruckLogics
-- [ ] Toro TMS
-- [ ] PCS Software
-- [ ] McLeod Software
-- [ ] Turvo
-- [ ] DAT One
-- [ ] Truckstop
-- [ ] Freightview
+- [x] Toro TMS
+- [x] PCS Software
+- [ ] McLeod Software <!-- mcleodsoftware.com 403 on 2026-12-24, retry -->
+- [x] Turvo
+- [x] DAT One
+- [x] Truckstop
+- [x] Freightview
 
 ## Refill 2026-12-22 — Staffing & recruiting
-- [ ] Recruiterflow
-- [ ] TrackerRMS
-- [ ] PCRecruiter
-- [ ] Top Echelon
-- [ ] TempWorks
-- [ ] Ceipal
-- [ ] Firefish
-- [ ] Gem
-- [ ] Hireflix
+- [x] Recruiterflow
+- [x] TrackerRMS
+- [x] PCRecruiter
+- [x] Top Echelon
+- [x] TempWorks
+- [x] Ceipal
+- [x] Firefish
+- [x] Gem
+- [x] Hireflix
 
 ## Refill 2026-12-22 — Moving companies & repair shops
-- [ ] Movegistics
-- [ ] MoverBase
-- [ ] MoveBoard
-- [ ] Elromco
-- [ ] Vonigo
-- [ ] RepairDesk
+- [x] Movegistics
+- [x] MoverBase
+- [x] MoveBoard — by Elromco
+- [x] Elromco — dup (MoveBoard)
+- [x] Vonigo
+- [x] RepairDesk
 - [ ] RepairQ
 - [ ] RO App
 - [ ] Hubtiger
@@ -2420,3 +2420,87 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 ## Refill 2026-12-22 — Home care
 - [ ] AxisCare
 - [ ] CareSmartz360
+
+## Refill 2026-12-24 — Resume building & business banking
+- [ ] Standard Resume
+- [ ] Slash
+
+## Refill 2026-12-24 — Landing pages & AI coding
+- [ ] Unicorn Platform
+- [ ] Versoly
+- [ ] Sourcegraph
+- [ ] Pieces
+- [ ] CodeRabbit
+- [ ] Greptile
+- [ ] Graphite
+
+## Refill 2026-12-24 — Data analysis & business listings
+- [ ] Octoparse
+- [ ] ParseHub
+- [ ] Apify
+- [ ] Bright Data
+
+## Refill 2026-12-24 — Tattoo, spa & med spa
+- [ ] TattooGenda
+- [ ] Venue Ink
+- [ ] Aesthetic Record
+- [ ] Pabau
+- [ ] AestheticsPro
+- [ ] PatientNow
+- [ ] Symplast
+
+## Refill 2026-12-24 — Landscaping & tree care
+- [ ] RealGreen
+- [ ] LawnPro
+- [ ] Arbostar
+
+## Refill 2026-12-24 — Roofing, HVAC & remodeling
+- [ ] EagleView
+- [ ] Buildxact
+- [ ] Successware
+- [ ] BuildOps
+- [ ] SumoQuote
+- [ ] Roofle
+
+## Refill 2026-12-24 — Parking, marinas & golf
+- [ ] Parklio
+- [ ] ParkMobile
+- [ ] Teesnap
+- [ ] Harbour Assist
+- [ ] DockMaster
+- [ ] Marina Master
+- [ ] Supreme Golf
+
+## Refill 2026-12-24 — Schools, libraries & nonprofits
+- [ ] Gradelink
+- [ ] FACTS
+- [ ] Alma
+- [ ] Keela
+- [ ] Aplos
+- [ ] Libib
+- [ ] Blackbaud
+
+## Refill 2026-12-24 — Manufacturing & quality
+- [ ] Fulcrum
+- [ ] JobBOSS
+- [ ] Tulip
+- [ ] Limble CMMS
+- [ ] UpKeep
+- [ ] MaintainX
+- [ ] Fiix
+- [ ] eMaint
+- [ ] QT9
+- [ ] Qualio
+- [ ] Greenlight Guru
+- [ ] SafetyCulture
+- [ ] Statii
+- [ ] Steelhead Technologies
+
+## Refill 2026-12-24 — E-signature, referral & couriers
+- [ ] Signaturely
+- [ ] Detrack
+- [ ] Dispatch Science
+- [ ] Elite EXTRA
+- [ ] CXT Software
+- [ ] Key Software Systems
+- [ ] Shipday
