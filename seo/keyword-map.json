@@ -2299,6 +2299,16 @@
    "support": []
   },
   {
+   "id": "category:affiliate-marketing",
+   "queries": [
+    "affiliate and referral marketing tools prices",
+    "affiliate and referral marketing software prices",
+    "affiliate and referral marketing tools free plans"
+   ],
+   "owner": "/category/affiliate-marketing/",
+   "support": []
+  },
+  {
    "id": "category:design-image",
    "queries": [
     "design images and stock media tools prices",
@@ -2326,6 +2336,16 @@
     "cloud and hosting infrastructure tools free plans"
    ],
    "owner": "/category/cloud/",
+   "support": []
+  },
+  {
+   "id": "category:automation",
+   "queries": [
+    "automation and integration tools prices",
+    "automation and integration software prices",
+    "automation and integration tools free plans"
+   ],
+   "owner": "/category/automation/",
    "support": []
   },
   {
