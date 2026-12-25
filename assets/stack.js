@@ -553,7 +553,7 @@
     fd.append('tool', name);
     fd.append('page', location.pathname);
     li.innerHTML = 'Sending&hellip;';
-    fetch('https://formspree.io/f/mzebnylr', { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
+    fetch('/api/forms/successgravity', { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
       .then(function (r) { if (!r.ok) throw new Error(); li.innerHTML = '&#9989; Thanks &mdash; &ldquo;' + esc(name) + '&rdquo; is on our list to add.'; })
       .catch(function () { li.innerHTML = 'Couldn&rsquo;t send. Email <a class="text-indigo-600 font-semibold" href="mailto:help@successgravity.com?subject=' + encodeURIComponent('Tool request: ' + name) + '">help@successgravity.com</a>.'; });
     track('tool_request', { tool: name });

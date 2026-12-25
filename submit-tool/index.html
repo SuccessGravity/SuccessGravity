@@ -80,7 +80,7 @@
   </header>
 
   <main class="container mx-auto px-4 py-12 max-w-2xl">
-    <form id="sg-submit-form" action="https://formspree.io/f/mzebnylr" method="POST" class="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 md:p-8">
+    <form id="sg-submit-form" action="/api/forms/successgravity" method="POST" class="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 md:p-8">
       <input type="hidden" name="_subject" value="[Success Gravity] New tool submission">
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <h2 class="text-lg font-bold text-gray-900 mb-1">About your tool</h2>
@@ -141,7 +141,7 @@
     var form = document.getElementById('sg-submit-form');
     var btn = document.getElementById('sg-submit-btn');
     var msg = document.getElementById('sg-submit-msg');
-    if (!form || !window.fetch) return; // no-JS fallback: normal POST to Formspree
+    if (!form || !window.fetch) return; // no-JS fallback: normal POST
     form.addEventListener('submit', function(e) {
       e.preventDefault();
       btn.disabled = true; btn.textContent = 'Sending\u2026';
