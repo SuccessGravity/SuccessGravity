@@ -74,7 +74,7 @@ footer p{margin:0 0 0 auto}
 #k .a{display:none;gap:8px;margin-top:12px}#k .a a{flex:1;height:44px;display:grid;place-items:center;border-radius:8px;background:#4f35e0;color:#fff;font-weight:600;text-decoration:none}#k .a a+a{background:var(--gold);color:#1b1540}
 @media(max-width:1700px){footer{flex-wrap:wrap;white-space:normal}footer p{margin:0}}
 @media(max-width:1240px){nav{display:none}}
-@media(max-width:900px),(max-height:500px),(hover:none){html,body{height:auto}body{overflow:auto}header{flex-wrap:wrap;gap:6px 12px;position:sticky;top:0;z-index:5}h1{white-space:normal}.f{margin:0;width:100%;flex-wrap:wrap}input,select{height:44px;font-size:16px;flex:1 1 40%}#n{width:100%}#n:empty{display:none}footer{flex-wrap:wrap;white-space:normal}footer p{margin:0}#w .lb{font-size:14px;line-height:30px;padding:0 10px}}
+@media(max-width:1023px),(max-height:500px),(hover:none){html,body{height:auto}body{overflow:auto}header{flex-wrap:wrap;gap:6px 12px;position:sticky;top:0;z-index:5}h1{white-space:normal}.f{margin:0;width:100%;flex-wrap:wrap}input,select{height:44px;font-size:16px;flex:1 1 40%}#n{width:100%}#n:empty{display:none}footer{flex-wrap:wrap;white-space:normal}footer p{margin:0}#w .e{pointer-events:none}#w .lb{font-size:14px;line-height:30px;padding:0 10px}}
 @media(max-height:500px){header{position:static}}
 @media(hover:none){#k{left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto;pointer-events:auto}#k .a{display:flex}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -121,13 +121,14 @@ footer p{margin:0 0 0 auto}
 // Logo wall. Tools, links and prices come live from /data/tools.json. wall.json holds, per tool id:
 // [traffic tier 0-7, cell in logos-small.webp, cell in logos-large.webp, how the tier was set]; -1 = no logo.
 // 0 = the site itself, 1 = a product on a shared site (two tiers down), 2 = its best-ranked subdomain, because the homepage
-// isn't in the report, 3 = the Tranco list, because the homepage isn't in the report but is in Tranco's top 1,000.
+// isn't in the report, 3 = the Tranco list, because the homepage isn't in the report but is in Tranco's top 1,000,
+// 4 = the rank of the whole site the link sits on.
 // A tool missing from wall.json still shows, at the smallest size, with its favicon.
 {
 const $=s=>document.querySelector(s),w=$('#w'),k=$('#k');
 const SIZE=[6,5,4,3,2,2,1,1],TIER=['top 1,000','top 5,000','top 10,000','top 50,000','top 100,000','top 500,000','top 1 million','outside the top 1 million'];
 const HUE=['#4f35e0','#0f766e','#b4236a','#b45309','#1d4ed8','#7e22ce','#be123c','#0369a1'];
-const touch=matchMedia('(hover:none)'),small=matchMedia('(max-width:900px),(max-height:500px),(hover:none)'),host=u=>{try{return new URL(u).hostname}catch(e){return''}};
+const touch=matchMedia('(hover:none)'),small=matchMedia('(max-width:1023px),(max-height:500px),(hover:none)'),host=u=>{try{return new URL(u).hostname}catch(e){return''}};
 let T=[],Z=[],hubs={};
 $('#g strong').insertAdjacentHTML('afterend',[[6,'Top 1K'],[5,'5K'],[4,'10K'],[3,'50K'],[2,'500K'],[1,'Everyone else']].map(([s,t])=>`<span><i style="width:${s*3+1}px;height:${s*3+1}px"></i>${t}</span>`).join(''));
 const logo=(e,t,s)=>{
@@ -188,7 +189,7 @@ let cur;
 const hide=()=>{k.hidden=true;cur?.classList.remove('h');cur=null};
 const show=e=>{const t=e.tool;if(!t)return hide();cur?.classList.remove('h');cur=e;e.classList.add('h');
   logo(k.querySelector('.l'),t,52);k.querySelector('b').textContent=t.n;k.querySelector('small').textContent=hubs[t.h].name;
-  k.querySelector('.d').textContent=t.b||'';k.querySelector('.v').textContent=t.auto?'':t.d===1?'Product on a shared site, shown smaller':(t.d===2?'Traffic of its busiest subdomain: ':'Website traffic: ')+TIER[t.v]+(t.d===3?' (Tranco list)':'');k.querySelector('.pr').textContent=t.p||'';
+  k.querySelector('.d').textContent=t.b||'';k.querySelector('.v').textContent=t.auto?'':t.d===1?'Product on a shared site, shown smaller':({2:'Traffic of its busiest subdomain: ',4:'Traffic of the site it is on: '}[t.d]||'Website traffic: ')+TIER[t.v]+(t.d===3?' (Tranco list)':'');k.querySelector('.pr').textContent=t.p||'';
   const[a,b]=k.querySelectorAll('.a a');a.href=e.href;b.style.display=t.rv?'':'none';if(t.rv)b.href=t.rv;
   k.hidden=false;if(touch.matches)return;
   const o=e.getBoundingClientRect();let x=o.right+10;if(x+300>innerWidth)x=o.left-300;
