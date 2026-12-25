@@ -189,7 +189,7 @@ function sgLogoHTML(link, name, icon) {
 // changes come from /data/price-changes.json, which the weekly routine updates.
 (function () {
   var LS_STACK = 'sg_stack_v1', LS_LAST = 'sg_last_visit', SS_PREV = 'sg_prev_visit';
-  var FORM_URL = 'https://formspree.io/f/mzebnylr';
+  var FORM_URL = '/api/forms/successgravity';
 
   function store(kind) {
     return function (k, v) {
