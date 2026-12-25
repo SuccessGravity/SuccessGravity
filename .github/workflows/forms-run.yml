@@ -1,0 +1,18 @@
+name: Forms - resend failed notifications, send the Monday email
+
+# Calls our form endpoint (workers/forms). It only does work that is due, so extra runs are harmless.
+# Mondays get several runs because GitHub can delay or drop a scheduled run.
+on:
+  schedule:
+    - cron: '23 3,9,15,21 * * *'
+    - cron: '7,37 15-18 * * 1'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: curl -fsS --retry 3 --max-time 60 https://successgravity.com/api/forms/run

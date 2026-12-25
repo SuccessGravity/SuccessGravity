@@ -8,9 +8,6 @@ preview_urls = false
 
 routes = [{ pattern = "successgravity.com/api/forms/*", zone_name = "successgravity.com" }]
 
-[triggers]
-crons = ["*/30 * * * *"]
-
 [[send_email]]
 name = "EMAIL"
 

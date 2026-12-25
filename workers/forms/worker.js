@@ -1,7 +1,9 @@
 // Success Gravity — our own form endpoint (Cloudflare Worker, no dependencies). Replaces Formspree.
 //
 //   POST /api/forms/<form>  → save to D1, then email the owner. Takes FormData, urlencoded or JSON.
-//   Cron (every 30 min)     → resend any notification that failed, so nothing sits unseen.
+//   /api/forms/run           → resend notifications that failed, and send the Monday email when it is due.
+//                              Called by .github/workflows/forms-run.yml (the account's 5 free cron triggers are
+//                              taken). Safe for anyone to call: it only does work that is due, once.
 //
 // The submission is saved BEFORE the email goes out: an email problem never loses one.
 // Emails go only to a verified destination address, which Cloudflare sends for free.
@@ -28,6 +30,10 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/forms/unsubscribe') return unsubscribe(request, env);
+    if (url.pathname === '/api/forms/run') {
+      await due(env);
+      return new Response('ok', { headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
+    }
     const m = url.pathname.match(/^\/api\/forms\/([a-z0-9-]+)\/?$/);
     const form = m && Object.hasOwn(FORMS, m[1]) ? FORMS[m[1]] : null;
     if (!form) return reply(request, null, 404, 'Unknown form.');
@@ -42,14 +48,17 @@ export default {
       return reply(request, form, 500, 'Something went wrong. Please try again.');
     }
   },
-  async scheduled(event, env) {
-    const { results } = await env.DB.prepare(
-      "SELECT * FROM submissions WHERE status = 'new' AND emailed_at IS NULL AND tries < ? ORDER BY id LIMIT 20"
-    ).bind(MAX_TRIES).all();
-    for (const row of results) if (FORMS[row.form]) await notify(env, FORMS[row.form], row);
-    await sendMonday(env);
-  },
+  async scheduled(event, env) { await due(env); },
 };
+
+async function due(env) {
+  // Older than 2 minutes, so a submission being handled right now isn't emailed twice
+  const { results } = await env.DB.prepare(
+    "SELECT * FROM submissions WHERE status = 'new' AND emailed_at IS NULL AND tries < ? AND created_at < datetime('now','-2 minutes') ORDER BY id LIMIT 10"
+  ).bind(MAX_TRIES).all();
+  for (const row of results) if (FORMS[row.form]) await notify(env, FORMS[row.form], row);
+  await sendMonday(env);
+}
 
 async function submit(request, env, form, name) {
   const body = await request.arrayBuffer();
