@@ -25,7 +25,7 @@ SELECT email, created_at, status, last_issue, last_error FROM subscribers;  -- n
 
 ## The Monday Price Watch email
 
-`newsletter.js` builds it from `data/price-changes.json` and `data/tools.json` and sends it on Mondays from 15:00 UTC, once per subscriber, with an unsubscribe link. It stays off until the Worker has `POSTAL_ADDRESS` (required by CAN-SPAM) and `SENDGRID_API_KEY` (secret; `successgravity.com` must be an authenticated sender there).
+`newsletter.js` builds it from `data/price-changes.json` and `data/tools.json` and sends it on Mondays from 15:00 UTC, once per subscriber, with an unsubscribe link. A signup counts only after its owner clicks the confirmation email (`pending` → `active`). It stays off until the Worker has `POSTAL_ADDRESS` (required by CAN-SPAM) and `SENDGRID_API_KEY` (secret; `successgravity.com` must be an authenticated sender there).
 
 ## Another site
 

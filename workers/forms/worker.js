@@ -10,7 +10,7 @@
 // NOTIFY_TO (a Worker variable, not in this public repo) is where notifications go.
 // To add a site or form, add a line to FORMS. Setup steps: README.md.
 
-import { subscribe, unsubscribe, sendMonday } from './newsletter.js';
+import { subscribe, manage, sendConfirmations, sendMonday } from './newsletter.js';
 
 const FORMS = {
   successgravity: {
@@ -22,14 +22,16 @@ const FORMS = {
 };
 const MAX_BYTES = 50000, MAX_FIELDS = 40, MAX_VALUE = 5000;
 const PER_IP = 5, WINDOW_MIN = 10; // submissions allowed per visitor per window
-const MAX_TRIES = 40;
+const MAX_TRIES = 200;
+const FORGET_IP = "UPDATE submissions SET ip_hash = NULL WHERE ip_hash IS NOT NULL AND created_at < datetime('now','-1 day')";
 const EMAIL_RE = /^[^\s@<>,;"]+@[^\s@<>,;"]+\.[^\s@<>,;"]+$/;
 const oneLine = (s) => String(s).replace(/[\r\n\t]+/g, ' ').trim();
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname === '/api/forms/unsubscribe') return unsubscribe(request, env);
+    if (url.pathname === '/api/forms/unsubscribe') return manage(request, env, 'unsubscribe');
+    if (url.pathname === '/api/forms/confirm') return manage(request, env, 'confirm');
     if (url.pathname === '/api/forms/run') {
       await due(env);
       return new Response('ok', { headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
@@ -52,11 +54,17 @@ export default {
 };
 
 async function due(env) {
+  await env.DB.prepare(FORGET_IP).run();
   // Older than 2 minutes, so a submission being handled right now isn't emailed twice
   const { results } = await env.DB.prepare(
     "SELECT * FROM submissions WHERE status = 'new' AND emailed_at IS NULL AND tries < ? AND created_at < datetime('now','-2 minutes') ORDER BY id LIMIT 10"
   ).bind(MAX_TRIES).all();
-  for (const row of results) if (FORMS[row.form]) await notify(env, FORMS[row.form], row);
+  for (const row of results) {
+    // At most one retry per submission every 30 minutes, however often this is called
+    const claim = await env.DB.prepare("UPDATE submissions SET retry_at = datetime('now') WHERE id = ? AND emailed_at IS NULL AND (retry_at IS NULL OR retry_at < datetime('now','-30 minutes')) RETURNING id").bind(row.id).first();
+    if (claim && FORMS[row.form]) await notify(env, FORMS[row.form], row);
+  }
+  await sendConfirmations(env);
   await sendMonday(env);
 }
 
@@ -73,7 +81,7 @@ async function submit(request, env, form, name) {
 
   // A hashed IP is kept for one day, only to slow down floods
   const ip = await hash((request.headers.get('CF-Connecting-IP') || '') + '|' + new Date().toISOString().slice(0, 10));
-  await env.DB.prepare("UPDATE submissions SET ip_hash = NULL WHERE ip_hash IS NOT NULL AND created_at < datetime('now','-1 day')").run();
+  await env.DB.prepare(FORGET_IP).run();
   const recent = await env.DB.prepare(
     "SELECT COUNT(*) AS n FROM submissions WHERE ip_hash = ? AND created_at > datetime('now', ?)"
   ).bind(ip, `-${WINDOW_MIN} minutes`).first('n');
