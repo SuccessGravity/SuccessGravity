@@ -32,7 +32,7 @@ export async function unsubscribe(request, env) {
   return page('Unsubscribe from the Monday Price Watch?', '<form method="post"><button style="font:inherit;padding:10px 18px">Unsubscribe</button></form>');
 }
 
-// Called every 30 minutes; does work only on Mondays from 15:00 UTC, once per subscriber per week
+// Called through /api/forms/run; does work only on Mondays from 15:00 UTC, once per subscriber per week
 export async function sendMonday(env, now = new Date()) {
   if (now.getUTCDay() !== 1 || now.getUTCHours() < SEND_HOUR_UTC) return 0;
   if (!env.POSTAL_ADDRESS || !(env.SENDGRID_API_KEY || env.NEWSLETTER_VIA === 'cloudflare')) { console.warn('newsletter not configured'); return 0; }

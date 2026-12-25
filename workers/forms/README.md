@@ -4,7 +4,7 @@ Replaces Formspree: no monthly limit. `POST https://successgravity.com/api/forms
 
 Used by three places on the site: the form on `/submit-tool/`, the newsletter signup (`assets/site.js`) and tool requests in My Stack (`assets/stack.js`).
 
-- **Saved first, emailed second.** If an email fails, the row stays with `emailed_at` empty and the cron resends it every 30 minutes.
+- **Saved first, emailed second.** If an email fails, the row stays with `emailed_at` empty and `/api/forms/run` resends it (GitHub Actions calls that every few hours: `.github/workflows/forms-run.yml`).
 - **Spam:** submissions are accepted only from our own site, at most 5 per visitor in 10 minutes, and ones that fill the hidden `_gotcha` field are stored as `status = 'spam'` without an email.
 - **Free:** Cloudflare doesn't charge for or count emails to a *verified destination address* of the account. Emailing anyone else (an auto-reply) needs Workers Paid.
 
@@ -12,7 +12,7 @@ Used by three places on the site: the form on `/submit-tool/`, the newsletter si
 
 1. Cloudflare → Email → verify the owner's address as a destination address and set it as the Worker variable `NOTIFY_TO`; onboard `successgravity.com` for sending (or have Email Routing on for it).
 2. `npx wrangler d1 create sg-forms`, put the id in `wrangler.toml`, then `npx wrangler d1 execute sg-forms --remote --file schema.sql`.
-3. `npx wrangler deploy`. Cloudflare also deploys it on every merge to main that touches `workers/forms/` (Workers Builds, root directory `workers/forms`).
+3. `npx wrangler deploy`, or paste `worker.js` and `newsletter.js` into the Worker's editor in the dashboard. Merging to main does **not** deploy it.
 
 ## See submissions
 
