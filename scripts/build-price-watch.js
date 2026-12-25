@@ -65,7 +65,7 @@ if (lastDate) log += '        </div>\n';
 if (!entries.length) log = '        <p class="text-gray-500">No changes logged yet.</p>\n';
 
 // ---- Stats ----
-const tracked = tools.tools.filter((t) => t.c !== 'government-resources' && (t.pm != null || t.usage) && (!t.ext || verified[t.id])).length;
+const tracked = tools.tools.filter((t) => verified[t.id] || (t.c !== 'government-resources' && !t.ext && (t.pm != null || t.usage))).length;
 const nVerified = Object.keys(verified).length;
 const lastCheck = Object.values(verified).map((v) => v.date).sort().pop() || pw.updated;
 const stats =
