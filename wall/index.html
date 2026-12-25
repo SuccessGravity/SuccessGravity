@@ -72,8 +72,10 @@ footer p{margin:0 0 0 auto}
 #k .l{width:52px;height:52px;flex:none;border-radius:8px;background-repeat:no-repeat;color:#fff;text-align:center;box-shadow:0 0 0 1px #0002;overflow:hidden}
 #k b{font-size:17px;display:block;line-height:1.2}#k small{font-size:13px;color:#5a5380}#k p{margin:10px 0 0}#k .v{font-weight:600;color:#4a2fd0}
 #k .a{display:none;gap:8px;margin-top:12px}#k .a a{flex:1;height:44px;display:grid;place-items:center;border-radius:8px;background:#4f35e0;color:#fff;font-weight:600;text-decoration:none}#k .a a+a{background:var(--gold);color:#1b1540}
-@media(max-width:1240px){footer{flex-wrap:wrap;white-space:normal}footer p{margin:0}nav{display:none}}
-@media(max-width:760px){html,body{height:auto}body{overflow:auto}header{flex-wrap:wrap;gap:6px 12px;position:sticky;top:0;z-index:5}h1{white-space:normal}.f{margin:0;width:100%;flex-wrap:wrap}input,select{height:44px;font-size:16px;flex:1 1 40%}#n{width:100%}#n:empty{display:none}#w .lb{font-size:14px;line-height:30px;padding:0 10px}}
+@media(max-width:1700px){footer{flex-wrap:wrap;white-space:normal}footer p{margin:0}}
+@media(max-width:1240px){nav{display:none}}
+@media(max-width:900px),(max-height:500px),(hover:none){html,body{height:auto}body{overflow:auto}header{flex-wrap:wrap;gap:6px 12px;position:sticky;top:0;z-index:5}h1{white-space:normal}.f{margin:0;width:100%;flex-wrap:wrap}input,select{height:44px;font-size:16px;flex:1 1 40%}#n{width:100%}#n:empty{display:none}footer{flex-wrap:wrap;white-space:normal}footer p{margin:0}#w .lb{font-size:14px;line-height:30px;padding:0 10px}}
+@media(max-height:500px){header{position:static}}
 @media(hover:none){#k{left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto;pointer-events:auto}#k .a{display:flex}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
   </style>
@@ -113,17 +115,19 @@ footer p{margin:0 0 0 auto}
 <a class="lb" data-h="courses-community" href="/category/courses-community/">Courses &amp; Communities</a>
 <noscript><p style="padding:16px">The logo wall needs JavaScript. You can also browse the <a href="/directory/">full directory</a>.</p></noscript>
 </main>
-<footer id="g"><strong>Website traffic rank</strong><p>Ranks: <a href="https://developer.chrome.com/docs/crux" target="_blank" rel="noopener">Chrome UX Report</a>, Nov 2026. Products on a shared site are shown smaller. Some links are affiliate links: <a href="/affiliate-disclosure/">disclosure</a>.</p></footer>
+<footer id="g"><strong>Website traffic rank</strong><p>Ranks: <a href="https://developer.chrome.com/docs/crux" target="_blank" rel="noopener">Chrome UX Report</a>, Nov 2026. Products on a shared site are shown smaller; sites with no homepage rank use a subdomain. Canva: <a href="https://tranco-list.eu/" target="_blank" rel="noopener">Tranco</a>. Some links are affiliate links: <a href="/affiliate-disclosure/">disclosure</a>.</p></footer>
 <div id="k" hidden><div class="r"><div class="l"></div><div><b></b><small></small></div></div><p class="d"></p><p class="v"></p><p class="pr"></p><div class="a"><a target="_blank" rel="noopener nofollow sponsored">Visit site</a><a>Read review</a></div></div>
 <script>
 // Logo wall. Tools, links and prices come live from /data/tools.json. wall.json holds, per tool id:
-// [traffic tier 0-7, cell in logos-small.webp, cell in logos-large.webp, 1 if a product on a shared site]; -1 = no logo.
+// [traffic tier 0-7, cell in logos-small.webp, cell in logos-large.webp, how the tier was set]; -1 = no logo.
+// 0 = the site itself, 1 = a product on a shared site (two tiers down), 2 = its best-ranked subdomain, because the homepage
+// isn't in the report, 3 = the Tranco list, because the homepage isn't in the report but is in Tranco's top 1,000.
 // A tool missing from wall.json still shows, at the smallest size, with its favicon.
 {
 const $=s=>document.querySelector(s),w=$('#w'),k=$('#k');
 const SIZE=[6,5,4,3,2,2,1,1],TIER=['top 1,000','top 5,000','top 10,000','top 50,000','top 100,000','top 500,000','top 1 million','outside the top 1 million'];
 const HUE=['#4f35e0','#0f766e','#b4236a','#b45309','#1d4ed8','#7e22ce','#be123c','#0369a1'];
-const touch=matchMedia('(hover:none)'),host=u=>{try{return new URL(u).hostname}catch(e){return''}};
+const touch=matchMedia('(hover:none)'),small=matchMedia('(max-width:900px),(max-height:500px),(hover:none)'),host=u=>{try{return new URL(u).hostname}catch(e){return''}};
 let T=[],Z=[],hubs={};
 $('#g strong').insertAdjacentHTML('afterend',[[6,'Top 1K'],[5,'5K'],[4,'10K'],[3,'50K'],[2,'500K'],[1,'Everyone else']].map(([s,t])=>`<span><i style="width:${s*3+1}px;height:${s*3+1}px"></i>${t}</span>`).join(''));
 const logo=(e,t,s)=>{
@@ -166,7 +170,7 @@ const fit=(W,H,LB)=>{
       if(!bad)return}}};
 const draw=()=>{
   if(!T.length)return;
-  const phone=innerWidth<=760,W=w.clientWidth,LB=phone?30:15;
+  const phone=small.matches,W=w.clientWidth,LB=phone?30:15;
   if(phone){let y=0;for(const z of Z){const C=Math.round(W/14);let R=Math.ceil(z.cells/C),p;while(!(p=pack(z,C,R)))R++;z.p=p;const h=R*W/C;z.box=[0,y,W+GAP,h+LB+GAP];y+=h+LB+GAP+8}w.style.flex='none';w.style.height=y+'px'}
   else{w.style.flex='';w.style.height='';fit(W,w.clientHeight,LB)}
   w.querySelectorAll('.e').forEach(e=>e.remove());
@@ -184,7 +188,7 @@ let cur;
 const hide=()=>{k.hidden=true;cur?.classList.remove('h');cur=null};
 const show=e=>{const t=e.tool;if(!t)return hide();cur?.classList.remove('h');cur=e;e.classList.add('h');
   logo(k.querySelector('.l'),t,52);k.querySelector('b').textContent=t.n;k.querySelector('small').textContent=hubs[t.h].name;
-  k.querySelector('.d').textContent=t.b||'';k.querySelector('.v').textContent=t.auto?'':t.d?'Product on a shared site, shown smaller':'Website traffic: '+TIER[t.v];k.querySelector('.pr').textContent=t.p||'';
+  k.querySelector('.d').textContent=t.b||'';k.querySelector('.v').textContent=t.auto?'':t.d===1?'Product on a shared site, shown smaller':(t.d===2?'Traffic of its busiest subdomain: ':'Website traffic: ')+TIER[t.v]+(t.d===3?' (Tranco list)':'');k.querySelector('.pr').textContent=t.p||'';
   const[a,b]=k.querySelectorAll('.a a');a.href=e.href;b.style.display=t.rv?'':'none';if(t.rv)b.href=t.rv;
   k.hidden=false;if(touch.matches)return;
   const o=e.getBoundingClientRect();let x=o.right+10;if(x+300>innerWidth)x=o.left-300;
@@ -200,10 +204,11 @@ k.querySelector('.a a').addEventListener('click',e=>cur&&lead(e.currentTarget.hr
 document.addEventListener('click',e=>{if(touch.matches&&!e.target.closest('.t,#k'))hide()});
 document.addEventListener('keydown',e=>e.key==='Escape'&&hide());
 $('#q').addEventListener('input',filter);$('#c').addEventListener('change',filter);
-let lw=0,lh=0,tm;addEventListener('resize',()=>{if(innerWidth===lw&&(innerWidth<=760||innerHeight===lh))return;lw=innerWidth;lh=innerHeight;hide();clearTimeout(tm);tm=setTimeout(draw,150)});
+let lw=0,lh=0,tm;addEventListener('resize',()=>{if(innerWidth===lw&&(innerHeight===lh||small.matches))return;lw=innerWidth;lh=innerHeight;hide();clearTimeout(tm);tm=setTimeout(draw,150)});
 Promise.all(['/data/tools.json','/wall/wall.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([d,m])=>{
   hubs=d.hubs;
   T=d.tools.map(t=>{const x=m[t.id],v=x?x[0]:7;return{n:t.n,l:t.l,b:t.b,p:t.p,rv:t.rv,pop:t.pop||0,h:hubs[t.h]?t.h:hubs[t.c]?t.c:'productivity',v,s:SIZE[v],i:x?x[1]:-1,g:x?x[2]:-1,d:x?x[3]:0,auto:!x}}).sort((a,b)=>a.v-b.v||b.pop-a.pop);
+  const seen=new Set();T=T.filter(t=>{const u=t.l.replace('://www.','://').replace(/\/+$/,'').toLowerCase();return !seen.has(u)&&seen.add(u)}); // listed twice in the directory
   for(const t of T){const a=t.e=document.createElement('a');a.className='t';a.tool=t;a.href=/^https?:/.test(t.l)?t.l:'/directory/';a.target='_blank';a.rel='noopener nofollow sponsored';a.setAttribute('aria-label',t.n)}
   for(const h in hubs){const t=T.filter(t=>t.h===h);if(!t.length)continue;
     let lb=w.querySelector(`.lb[data-h="${h}"]`);if(!lb){lb=document.createElement('a');lb.className='lb';lb.href=`/category/${h}/`;lb.textContent=hubs[h].name;w.append(lb)}
