@@ -1238,6 +1238,18 @@
    ]
   },
   {
+   "id": "review:getresponse",
+   "queries": [
+    "getresponse review",
+    "is getresponse worth it",
+    "getresponse pros and cons"
+   ],
+   "owner": "/review/getresponse/",
+   "support": [
+    "/pricing/getresponse/"
+   ]
+  },
+  {
    "id": "review:google-gemini",
    "queries": [
     "google gemini review",
@@ -1398,6 +1410,18 @@
    ]
   },
   {
+   "id": "review:mailerlite",
+   "queries": [
+    "mailerlite review",
+    "is mailerlite worth it",
+    "mailerlite pros and cons"
+   ],
+   "owner": "/review/mailerlite/",
+   "support": [
+    "/pricing/mailerlite/"
+   ]
+  },
+  {
    "id": "review:mailmodo",
    "queries": [
     "mailmodo review",
@@ -1528,7 +1552,8 @@
    ],
    "owner": "/review/salesforce/",
    "support": [
-    "/pricing/salesforce/"
+    "/pricing/salesforce/",
+    "/alternatives/salesforce/"
    ]
   },
   {
@@ -1823,6 +1848,19 @@
    ]
   },
   {
+   "id": "alternatives:salesforce",
+   "queries": [
+    "salesforce alternatives",
+    "best salesforce alternatives",
+    "sites like salesforce",
+    "cheaper than salesforce"
+   ],
+   "owner": "/alternatives/salesforce/",
+   "support": [
+    "/review/salesforce/"
+   ]
+  },
+  {
    "id": "alternatives:semrush",
    "queries": [
     "semrush alternatives",
@@ -1916,6 +1954,15 @@
     "mailmodo vs activecampaign"
    ],
    "owner": "/compare/activecampaign-vs-mailmodo/",
+   "support": []
+  },
+  {
+   "id": "compare:buffer-vs-hootsuite",
+   "queries": [
+    "buffer vs hootsuite",
+    "hootsuite vs buffer"
+   ],
+   "owner": "/compare/buffer-vs-hootsuite/",
    "support": []
   },
   {
@@ -2114,6 +2161,15 @@
     "top crm software for small business"
    ],
    "owner": "/best/best-crm-software/",
+   "support": []
+  },
+  {
+   "id": "best:best-customer-support-software",
+   "queries": [
+    "best customer support software for small business",
+    "top customer support software for small business"
+   ],
+   "owner": "/best/best-customer-support-software/",
    "support": []
   },
   {
@@ -2532,6 +2588,14 @@
     "how to set up google search console"
    ],
    "owner": "/guides/google-search-console-setup/",
+   "support": []
+  },
+  {
+   "id": "guide:google-tag-manager-setup",
+   "queries": [
+    "how to set up google tag manager"
+   ],
+   "owner": "/guides/google-tag-manager-setup/",
    "support": []
   },
   {
