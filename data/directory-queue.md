@@ -2262,14 +2262,14 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-16 — Small-business insurance
 - [x] Next Insurance — added as NEXT Insurance
-- [ ] Thimble <!-- thimble.com 403 on 2026-12-28, retry -->
+- [ ] Thimble <!-- thimble.com 403 on 2026-12-29, retry -->
 - [x] Embroker
 - [x] Vouch
 - [x] Pie Insurance
 
 ## Refill 2026-12-19 — Loyalty, referrals, forms & e-signature
 - [x] Yotpo Loyalty — dup (Yotpo)
-- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-28, retry -->
+- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-29, retry -->
 - [x] Talon.One
 - [x] Open Loyalty
 - [x] Perspective Funnels — dup (Perspective)
@@ -2281,7 +2281,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Causal — not added: causal.app now redirects to lucanet.com (acquired by LucaNet) (2026-12-21)
 - [x] Bettermode
 - [x] Rize
-- [ ] QuickBooks Time <!-- quickbooks.intuit.com timed out on 2026-12-28, retry -->
+- [ ] QuickBooks Time <!-- quickbooks.intuit.com 502 on 2026-12-29, retry -->
 - [x] SkuVault — not added: skuvault.com pricing now redirects to linnworks.com (2026-12-22)
 - [x] Craftybase — dup: renamed Stocksmith, see earlier note
 
@@ -2293,11 +2293,11 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-19 — Childcare
 - [x] Famly
-- [ ] Sandbox Software <!-- sandboxsoftware.com 502 on 2026-12-28, retry -->
+- [ ] Sandbox Software <!-- sandboxsoftware.com 502 on 2026-12-29, retry -->
 
 ## Refill 2026-12-19 — Breweries, wineries & farms
-- [ ] Ekos <!-- goekos.com 403 on 2026-12-28, retry -->
-- [ ] Orchestrated Beer <!-- orchestratedbeer.com 502 on 2026-12-28, retry -->
+- [ ] Ekos <!-- goekos.com 403 on 2026-12-29, retry -->
+- [ ] Orchestrated Beer <!-- orchestratedbeer.com 502 on 2026-12-29, retry -->
 - [x] Commerce7
 - [x] WineDirect
 - [x] Vintrace
@@ -2325,7 +2325,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] JobAdder
 - [x] Crelate
 - [x] Recruit CRM
-- [ ] Vincere <!-- vincere.io 403 on 2026-12-28, retry -->
+- [ ] Vincere <!-- vincere.io 403 on 2026-12-29, retry -->
 - [x] Avionté — added as Avionte
 - [x] CATS
 
@@ -2336,8 +2336,8 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 ## Refill 2026-12-19 — Freight & travel agencies
 - [x] Rose Rocket
 - [x] Tai TMS — added as Descartes Tai TMS
-- [ ] Alvys <!-- alvys.com 403 on 2026-12-28, retry -->
-- [ ] Ascend TMS <!-- theascendtms.com connection failed on 2026-12-28, retry -->
+- [ ] Alvys <!-- alvys.com 403 on 2026-12-29, retry -->
+- [ ] Ascend TMS <!-- theascendtms.com connection failed on 2026-12-29, retry -->
 - [x] Truckbase
 - [x] Travefy
 - [x] TravelJoy
@@ -2358,12 +2358,12 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Safari Portal
 
 ## Refill 2026-12-22 — Trucking & freight
-- [ ] TruckingOffice <!-- truckingoffice.com 403 on 2026-12-28, retry -->
+- [ ] TruckingOffice <!-- truckingoffice.com 403 on 2026-12-29, retry -->
 - [x] Rigbooks
 - [x] TruckLogics
 - [x] Toro TMS
 - [x] PCS Software
-- [ ] McLeod Software <!-- mcleodsoftware.com 403 on 2026-12-28, retry -->
+- [ ] McLeod Software <!-- mcleodsoftware.com 403 on 2026-12-29, retry -->
 - [x] Turvo
 - [x] DAT One
 - [x] Truckstop
@@ -2406,8 +2406,8 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Skimmer
 - [x] Pool Brain
 - [x] Briostack
-- [ ] TrackTik <!-- 403 on 2026-12-28, retry -->
-- [ ] Silvertrac <!-- 403 (pricing URL redirects to trackforce.com) on 2026-12-28, retry -->
+- [ ] TrackTik <!-- 403 on 2026-12-29, retry -->
+- [ ] Silvertrac <!-- 403 (pricing URL redirects to trackforce.com) on 2026-12-29, retry -->
 - [x] Belfry
 
 ## Refill 2026-12-22 — Consignment, rental & job shops
@@ -2419,7 +2419,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Paperless Parts
 
 ## Refill 2026-12-22 — Home care
-- [ ] AxisCare <!-- axiscare.com 403 on 2026-12-28, retry -->
+- [ ] AxisCare <!-- axiscare.com 403 on 2026-12-29, retry -->
 - [x] CareSmartz360
 
 ## Refill 2026-12-24 — Resume building & business banking
@@ -2457,10 +2457,10 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-24 — Roofing, HVAC & remodeling
 - [x] EagleView
-- [ ] Buildxact <!-- buildxact.com 403 on 2026-12-28, retry -->
-- [ ] Successware <!-- successware.com 403 on 2026-12-28, retry -->
+- [ ] Buildxact <!-- buildxact.com 403 on 2026-12-29, retry -->
+- [ ] Successware <!-- successware.com 403 on 2026-12-29, retry -->
 - [x] BuildOps
-- [ ] SumoQuote <!-- pricing page redirects to jobnimbus.com, 403 on 2026-12-28, retry -->
+- [x] SumoQuote — not added: acquired by JobNimbus (listed separately); its pricing page redirects to jobnimbus.com (2026-12-29)
 - [x] Roofle — not added: roofle.com now redirects to SalesRabbit (Roof Rabbit) (2026-12-27)
 
 ## Refill 2026-12-24 — Parking, marinas & golf
@@ -2470,14 +2470,14 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Harbour Assist
 - [x] DockMaster
 - [ ] Marina Master <!-- marinamaster.com redirects to a domain-sale page; find the official site on 2026-12-28, retry -->
-- [ ] Supreme Golf <!-- supremegolf.com 403 on 2026-12-28, retry -->
+- [ ] Supreme Golf <!-- supremegolf.com 403 on 2026-12-29, retry -->
 
 ## Refill 2026-12-24 — Schools, libraries & nonprofits
 - [x] Gradelink
 - [x] FACTS
 - [x] Alma — added as Alma SIS
-- [ ] Keela <!-- keela.co 403 on 2026-12-28, retry -->
-- [ ] Aplos <!-- aplos.com 403 on 2026-12-28, retry -->
+- [ ] Keela <!-- keela.co 403 on 2026-12-29, retry -->
+- [ ] Aplos <!-- aplos.com 403 on 2026-12-29, retry -->
 - [x] Libib
 - [x] Blackbaud
 
@@ -2507,30 +2507,30 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Shipday
 
 ## Refill 2026-12-28 — Maintenance & asset tracking
-- [ ] MicroMain
-- [ ] Asset Panda
-- [ ] Asset Infinity
-- [ ] EZO
-- [ ] Snipe-IT
-- [ ] Maintenance Care
-- [ ] Click Maint
-- [ ] Tractian
+- [x] MicroMain
+- [x] Asset Panda
+- [x] Asset Infinity
+- [x] EZO
+- [x] Snipe-IT
+- [x] Maintenance Care
+- [x] Click Maint
+- [x] Tractian
 
 ## Refill 2026-12-28 — Quality & workplace safety
-- [ ] MasterControl
-- [ ] SimplerQMS
-- [ ] Scilife
-- [ ] Dot Compliance
-- [ ] isoTracker
-- [ ] Lumiform
-- [ ] GoAudits
-- [ ] SafetyIQ
-- [ ] Safesite
+- [x] MasterControl
+- [x] SimplerQMS
+- [x] Scilife
+- [x] Dot Compliance
+- [x] isoTracker
+- [x] Lumiform
+- [x] GoAudits
+- [x] SafetyIQ
+- [x] Safesite
 
 ## Refill 2026-12-28 — Delivery & routing
-- [ ] Bringg
-- [ ] Metrobi
-- [ ] Zeo Route Planner
+- [x] Bringg
+- [x] Metrobi
+- [x] Zeo Route Planner
 - [ ] RouteXL
 - [ ] EasyRoutes
 - [ ] Route4Me

@@ -24,6 +24,7 @@
       "emoji": "📈",
       "keys": [
         "seo-tools",
+        "seo",
         "seo-marketing",
         "business-listing",
         "ppc-advertising-management"
@@ -54,7 +55,8 @@
       "short": "Social Media",
       "emoji": "📱",
       "keys": [
-        "social-media-management"
+        "social-media-management",
+        "social-media"
       ]
     },
     "ai-platforms": {
