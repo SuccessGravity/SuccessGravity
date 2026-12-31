@@ -1250,6 +1250,18 @@
    ]
   },
   {
+   "id": "review:google-analytics-4",
+   "queries": [
+    "google analytics 4 review",
+    "is google analytics 4 worth it",
+    "google analytics 4 pros and cons"
+   ],
+   "owner": "/review/google-analytics-4/",
+   "support": [
+    "/pricing/google-analytics-4/"
+   ]
+  },
+  {
    "id": "review:google-gemini",
    "queries": [
     "google gemini review",
@@ -2644,6 +2656,14 @@
     "how to set up klaviyo for shopify"
    ],
    "owner": "/guides/klaviyo-shopify-setup/",
+   "support": []
+  },
+  {
+   "id": "guide:looker-studio-marketing-dashboard",
+   "queries": [
+    "how to build a free marketing dashboard in looker studio"
+   ],
+   "owner": "/guides/looker-studio-marketing-dashboard/",
    "support": []
   },
   {
