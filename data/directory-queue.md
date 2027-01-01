@@ -2262,14 +2262,14 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-16 — Small-business insurance
 - [x] Next Insurance — added as NEXT Insurance
-- [ ] Thimble <!-- thimble.com 403 on 2026-12-31, retry -->
+- [ ] Thimble <!-- thimble.com 403 on 2027-01-01, retry -->
 - [x] Embroker
 - [x] Vouch
 - [x] Pie Insurance
 
 ## Refill 2026-12-19 — Loyalty, referrals, forms & e-signature
 - [x] Yotpo Loyalty — dup (Yotpo)
-- [ ] Rise.ai <!-- rise.ai 403 on 2026-12-31, retry -->
+- [ ] Rise.ai <!-- rise.ai 403 on 2027-01-01, retry -->
 - [x] Talon.One
 - [x] Open Loyalty
 - [x] Perspective Funnels — dup (Perspective)
@@ -2281,7 +2281,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Causal — not added: causal.app now redirects to lucanet.com (acquired by LucaNet) (2026-12-21)
 - [x] Bettermode
 - [x] Rize
-- [ ] QuickBooks Time <!-- quickbooks.intuit.com 502 on 2026-12-31, retry -->
+- [ ] QuickBooks Time <!-- quickbooks.intuit.com 502 on 2027-01-01, retry -->
 - [x] SkuVault — not added: skuvault.com pricing now redirects to linnworks.com (2026-12-22)
 - [x] Craftybase — dup: renamed Stocksmith, see earlier note
 
@@ -2293,11 +2293,11 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-19 — Childcare
 - [x] Famly
-- [ ] Sandbox Software <!-- sandboxsoftware.com 502 on 2026-12-31, retry -->
+- [ ] Sandbox Software <!-- sandboxsoftware.com 502 on 2027-01-01, retry -->
 
 ## Refill 2026-12-19 — Breweries, wineries & farms
-- [ ] Ekos <!-- goekos.com 403 on 2026-12-31, retry -->
-- [ ] Orchestrated Beer <!-- orchestratedbeer.com 502 on 2026-12-31, retry -->
+- [ ] Ekos <!-- goekos.com 403 on 2027-01-01, retry -->
+- [ ] Orchestrated Beer <!-- orchestratedbeer.com 502 on 2027-01-01, retry -->
 - [x] Commerce7
 - [x] WineDirect
 - [x] Vintrace
@@ -2325,7 +2325,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] JobAdder
 - [x] Crelate
 - [x] Recruit CRM
-- [ ] Vincere <!-- vincere.io 403 on 2026-12-31, retry -->
+- [ ] Vincere <!-- vincere.io 403 on 2027-01-01, retry -->
 - [x] Avionté — added as Avionte
 - [x] CATS
 
@@ -2337,7 +2337,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Rose Rocket
 - [x] Tai TMS — added as Descartes Tai TMS
 - [x] Alvys
-- [ ] Ascend TMS <!-- theascendtms.com connection failed on 2026-12-31, retry -->
+- [ ] Ascend TMS <!-- theascendtms.com connection failed on 2027-01-01, retry -->
 - [x] Truckbase
 - [x] Travefy
 - [x] TravelJoy
@@ -2358,12 +2358,12 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Safari Portal
 
 ## Refill 2026-12-22 — Trucking & freight
-- [ ] TruckingOffice <!-- truckingoffice.com 403 on 2026-12-31, retry -->
+- [ ] TruckingOffice <!-- truckingoffice.com 403 on 2027-01-01, retry -->
 - [x] Rigbooks
 - [x] TruckLogics
 - [x] Toro TMS
 - [x] PCS Software
-- [ ] McLeod Software <!-- mcleodsoftware.com 403 on 2026-12-31, retry -->
+- [ ] McLeod Software <!-- mcleodsoftware.com 403 on 2027-01-01, retry -->
 - [x] Turvo
 - [x] DAT One
 - [x] Truckstop
@@ -2406,8 +2406,8 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Skimmer
 - [x] Pool Brain
 - [x] Briostack
-- [ ] TrackTik <!-- 403 on 2026-12-31, retry -->
-- [ ] Silvertrac <!-- 403 (pricing URL redirects to trackforce.com) on 2026-12-31, retry -->
+- [ ] TrackTik <!-- 403 on 2027-01-01, retry -->
+- [ ] Silvertrac <!-- 403 (pricing URL redirects to trackforce.com) on 2027-01-01, retry -->
 - [x] Belfry
 
 ## Refill 2026-12-22 — Consignment, rental & job shops
@@ -2419,7 +2419,7 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Paperless Parts
 
 ## Refill 2026-12-22 — Home care
-- [ ] AxisCare <!-- axiscare.com 403 on 2026-12-31, retry -->
+- [ ] AxisCare <!-- axiscare.com 403 on 2027-01-01, retry -->
 - [x] CareSmartz360
 
 ## Refill 2026-12-24 — Resume building & business banking
@@ -2457,8 +2457,8 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 
 ## Refill 2026-12-24 — Roofing, HVAC & remodeling
 - [x] EagleView
-- [ ] Buildxact <!-- buildxact.com 403 on 2026-12-31, retry -->
-- [ ] Successware <!-- successware.com 403 on 2026-12-31, retry -->
+- [ ] Buildxact <!-- buildxact.com 403 on 2027-01-01, retry -->
+- [ ] Successware <!-- successware.com 403 on 2027-01-01, retry -->
 - [x] BuildOps
 - [x] SumoQuote — not added: acquired by JobNimbus (listed separately); its pricing page redirects to jobnimbus.com (2026-12-29)
 - [x] Roofle — not added: roofle.com now redirects to SalesRabbit (Roof Rabbit) (2026-12-27)
@@ -2469,15 +2469,15 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] Teesnap
 - [x] Harbour Assist
 - [x] DockMaster
-- [ ] Marina Master <!-- marinamaster.com redirects to a domain-sale page; find the official site on 2026-12-31, retry -->
-- [ ] Supreme Golf <!-- supremegolf.com 403 on 2026-12-31, retry -->
+- [ ] Marina Master <!-- marinamaster.com redirects to a domain-sale page; find the official site on 2027-01-01, retry -->
+- [ ] Supreme Golf <!-- supremegolf.com 403 on 2027-01-01, retry -->
 
 ## Refill 2026-12-24 — Schools, libraries & nonprofits
 - [x] Gradelink
 - [x] FACTS
 - [x] Alma — added as Alma SIS
 - [x] Keela
-- [ ] Aplos <!-- aplos.com 403 on 2026-12-31, retry -->
+- [ ] Aplos <!-- aplos.com 403 on 2027-01-01, retry -->
 - [x] Libib
 - [x] Blackbaud
 
@@ -2577,38 +2577,38 @@ Skip a line if the tool already exists (same name or website) — just tick it a
 - [x] ScreenCloud
 - [x] OptiSigns
 - [x] Rise Vision
-- [ ] TelemetryTV
-- [ ] NoviSign
+- [x] TelemetryTV
+- [x] NoviSign
 
 ## Refill 2026-12-28 — Visitor, desk & coworking management
-- [ ] Envoy
-- [ ] Sign In App
-- [ ] Skedda
-- [ ] Robin
-- [ ] OfficeRnD
-- [ ] Nexudus
-- [ ] Cobot
-- [ ] Optix
+- [x] Envoy
+- [x] Sign In App
+- [x] Skedda
+- [x] Robin
+- [x] OfficeRnD
+- [x] Nexudus
+- [x] Cobot
+- [x] Optix
 
 ## Refill 2026-12-31 — Digital signage
-- [ ] Screenly
-- [ ] Play Digital Signage
-- [ ] Xibo
-- [ ] Mvix
-- [ ] Raydiant
-- [ ] Look Digital Signage
-- [ ] Kitcast
-- [ ] Fugo
-- [ ] AbleSign
-- [ ] Poster Booking
-- [ ] piSignage
-- [ ] UPshow
+- [x] Screenly
+- [x] Play Digital Signage
+- [x] Xibo
+- [x] Mvix
+- [x] Raydiant — not added: raydiant.com now redirects to Displai (displai.ai) (2027-01-01)
+- [x] Look Digital Signage
+- [x] Kitcast
+- [x] Fugo
+- [x] AbleSign
+- [x] Poster Booking — added as PosterBooking
+- [x] piSignage
+- [x] UPshow — not added: upshow.tv now redirects to EverPass Media (2027-01-01)
 - [ ] Intuiface
 
 ## Refill 2026-12-31 — Visitor, desk & coworking management
 - [ ] Greetly
 - [ ] Vizito
-- [ ] SwipedOn
+- [x] SwipedOn — not added: now part of Sign In App, which is listed (2027-01-01)
 - [ ] Lobbytrack
 - [ ] iLobby
 - [ ] The Receptionist
